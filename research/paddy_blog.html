@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="en-GB" prefix="og: https://ogp.me/ns#" >
+<head><meta charset="UTF-8"><script>if(navigator.userAgent.match(/MSIE|Internet Explorer/i)||navigator.userAgent.match(/Trident\/7\..*?rv:11/i)){var href=document.location.href;if(!href.match(/[?&]nowprocket/)){if(href.indexOf("?")==-1){if(href.indexOf("#")==-1){document.location.href=href+"?nowprocket=1"}else{document.location.href=href.replace("#","?nowprocket=1#")}}else{if(href.indexOf("#")==-1){document.location.href=href+"&nowprocket=1"}else{document.location.href=href.replace("#","&nowprocket=1#")}}}}</script><script>(()=>{class RocketLazyLoadScripts{constructor(){this.v="2.0.5",this.userEvents=["keydown","keyup","mousedown","mouseup","mousemove","mouseover","mouseout","touchmove","touchstart","touchend","touchcancel","wheel","click","dblclick","input"],this.attributeEvents=["onblur","onclick","oncontextmenu","ondblclick","onfocus","onmousedown","onmouseenter","onmouseleave","onmousemove","onmouseout","onmouseover","onmouseup","onmousewheel","onscroll","onsubmit"]}async t(){this.i(),this.o(),/iP(ad|hone)/.test(navigator.userAgent)&&this.h(),this.u(),this.l(this),this.m(),this.k(this),this.p(this),this._(),await Promise.all([this.R(),this.L()]),this.lastBreath=Date.now(),this.S(this),this.P(),this.D(),this.O(),this.M(),await this.C(this.delayedScripts.normal),await this.C(this.delayedScripts.defer),await this.C(this.delayedScripts.async),await this.T(),await this.F(),await this.j(),await this.A(),window.dispatchEvent(new Event("rocket-allScriptsLoaded")),this.everythingLoaded=!0,this.lastTouchEnd&&await new Promise(t=>setTimeout(t,500-Date.now()+this.lastTouchEnd)),this.I(),this.H(),this.U(),this.W()}i(){this.CSPIssue=sessionStorage.getItem("rocketCSPIssue"),document.addEventListener("securitypolicyviolation",t=>{this.CSPIssue||"script-src-elem"!==t.violatedDirective||"data"!==t.blockedURI||(this.CSPIssue=!0,sessionStorage.setItem("rocketCSPIssue",!0))},{isRocket:!0})}o(){window.addEventListener("pageshow",t=>{this.persisted=t.persisted,this.realWindowLoadedFired=!0},{isRocket:!0}),window.addEventListener("pagehide",()=>{this.onFirstUserAction=null},{isRocket:!0})}h(){let t;function e(e){t=e}window.addEventListener("touchstart",e,{isRocket:!0}),window.addEventListener("touchend",function i(o){o.changedTouches[0]&&t.changedTouches[0]&&Math.abs(o.changedTouches[0].pageX-t.changedTouches[0].pageX)<10&&Math.abs(o.changedTouches[0].pageY-t.changedTouches[0].pageY)<10&&o.timeStamp-t.timeStamp<200&&(window.removeEventListener("touchstart",e,{isRocket:!0}),window.removeEventListener("touchend",i,{isRocket:!0}),"INPUT"===o.target.tagName&&"text"===o.target.type||(o.target.dispatchEvent(new TouchEvent("touchend",{target:o.target,bubbles:!0})),o.target.dispatchEvent(new MouseEvent("mouseover",{target:o.target,bubbles:!0})),o.target.dispatchEvent(new PointerEvent("click",{target:o.target,bubbles:!0,cancelable:!0,detail:1,clientX:o.changedTouches[0].clientX,clientY:o.changedTouches[0].clientY})),event.preventDefault()))},{isRocket:!0})}q(t){this.userActionTriggered||("mousemove"!==t.type||this.firstMousemoveIgnored?"keyup"===t.type||"mouseover"===t.type||"mouseout"===t.type||(this.userActionTriggered=!0,this.onFirstUserAction&&this.onFirstUserAction()):this.firstMousemoveIgnored=!0),"click"===t.type&&t.preventDefault(),t.stopPropagation(),t.stopImmediatePropagation(),"touchstart"===this.lastEvent&&"touchend"===t.type&&(this.lastTouchEnd=Date.now()),"click"===t.type&&(this.lastTouchEnd=0),this.lastEvent=t.type,t.composedPath&&t.composedPath()[0].getRootNode()instanceof ShadowRoot&&(t.rocketTarget=t.composedPath()[0]),this.savedUserEvents.push(t)}u(){this.savedUserEvents=[],this.userEventHandler=this.q.bind(this),this.userEvents.forEach(t=>window.addEventListener(t,this.userEventHandler,{passive:!1,isRocket:!0})),document.addEventListener("visibilitychange",this.userEventHandler,{isRocket:!0})}U(){this.userEvents.forEach(t=>window.removeEventListener(t,this.userEventHandler,{passive:!1,isRocket:!0})),document.removeEventListener("visibilitychange",this.userEventHandler,{isRocket:!0}),this.savedUserEvents.forEach(t=>{(t.rocketTarget||t.target).dispatchEvent(new window[t.constructor.name](t.type,t))})}m(){const t="return false",e=Array.from(this.attributeEvents,t=>"data-rocket-"+t),i="["+this.attributeEvents.join("],[")+"]",o="[data-rocket-"+this.attributeEvents.join("],[data-rocket-")+"]",s=(e,i,o)=>{o&&o!==t&&(e.setAttribute("data-rocket-"+i,o),e["rocket"+i]=new Function("event",o),e.setAttribute(i,t))};new MutationObserver(t=>{for(const n of t)"attributes"===n.type&&(n.attributeName.startsWith("data-rocket-")||this.everythingLoaded?n.attributeName.startsWith("data-rocket-")&&this.everythingLoaded&&this.N(n.target,n.attributeName.substring(12)):s(n.target,n.attributeName,n.target.getAttribute(n.attributeName))),"childList"===n.type&&n.addedNodes.forEach(t=>{if(t.nodeType===Node.ELEMENT_NODE)if(this.everythingLoaded)for(const i of[t,...t.querySelectorAll(o)])for(const t of i.getAttributeNames())e.includes(t)&&this.N(i,t.substring(12));else for(const e of[t,...t.querySelectorAll(i)])for(const t of e.getAttributeNames())this.attributeEvents.includes(t)&&s(e,t,e.getAttribute(t))})}).observe(document,{subtree:!0,childList:!0,attributeFilter:[...this.attributeEvents,...e]})}I(){this.attributeEvents.forEach(t=>{document.querySelectorAll("[data-rocket-"+t+"]").forEach(e=>{this.N(e,t)})})}N(t,e){const i=t.getAttribute("data-rocket-"+e);i&&(t.setAttribute(e,i),t.removeAttribute("data-rocket-"+e))}k(t){Object.defineProperty(HTMLElement.prototype,"onclick",{get(){return this.rocketonclick||null},set(e){this.rocketonclick=e,this.setAttribute(t.everythingLoaded?"onclick":"data-rocket-onclick","this.rocketonclick(event)")}})}S(t){function e(e,i){let o=e[i];e[i]=null,Object.defineProperty(e,i,{get:()=>o,set(s){t.everythingLoaded?o=s:e["rocket"+i]=o=s}})}e(document,"onreadystatechange"),e(window,"onload"),e(window,"onpageshow");try{Object.defineProperty(document,"readyState",{get:()=>t.rocketReadyState,set(e){t.rocketReadyState=e},configurable:!0}),document.readyState="loading"}catch(t){console.log("WPRocket DJE readyState conflict, bypassing")}}l(t){this.originalAddEventListener=EventTarget.prototype.addEventListener,this.originalRemoveEventListener=EventTarget.prototype.removeEventListener,this.savedEventListeners=[],EventTarget.prototype.addEventListener=function(e,i,o){o&&o.isRocket||!t.B(e,this)&&!t.userEvents.includes(e)||t.B(e,this)&&!t.userActionTriggered||e.startsWith("rocket-")||t.everythingLoaded?t.originalAddEventListener.call(this,e,i,o):(t.savedEventListeners.push({target:this,remove:!1,type:e,func:i,options:o}),"mouseenter"!==e&&"mouseleave"!==e||t.originalAddEventListener.call(this,e,t.savedUserEvents.push,o))},EventTarget.prototype.removeEventListener=function(e,i,o){o&&o.isRocket||!t.B(e,this)&&!t.userEvents.includes(e)||t.B(e,this)&&!t.userActionTriggered||e.startsWith("rocket-")||t.everythingLoaded?t.originalRemoveEventListener.call(this,e,i,o):t.savedEventListeners.push({target:this,remove:!0,type:e,func:i,options:o})}}J(t,e){this.savedEventListeners=this.savedEventListeners.filter(i=>{let o=i.type,s=i.target||window;return e!==o||t!==s||(this.B(o,s)&&(i.type="rocket-"+o),this.$(i),!1)})}H(){EventTarget.prototype.addEventListener=this.originalAddEventListener,EventTarget.prototype.removeEventListener=this.originalRemoveEventListener,this.savedEventListeners.forEach(t=>this.$(t))}$(t){t.remove?this.originalRemoveEventListener.call(t.target,t.type,t.func,t.options):this.originalAddEventListener.call(t.target,t.type,t.func,t.options)}p(t){let e;function i(e){return t.everythingLoaded?e:e.split(" ").map(t=>"load"===t||t.startsWith("load.")?"rocket-jquery-load":t).join(" ")}function o(o){function s(e){const s=o.fn[e];o.fn[e]=o.fn.init.prototype[e]=function(){return this[0]===window&&t.userActionTriggered&&("string"==typeof arguments[0]||arguments[0]instanceof String?arguments[0]=i(arguments[0]):"object"==typeof arguments[0]&&Object.keys(arguments[0]).forEach(t=>{const e=arguments[0][t];delete arguments[0][t],arguments[0][i(t)]=e})),s.apply(this,arguments),this}}if(o&&o.fn&&!t.allJQueries.includes(o)){const e={DOMContentLoaded:[],"rocket-DOMContentLoaded":[]};for(const t in e)document.addEventListener(t,()=>{e[t].forEach(t=>t())},{isRocket:!0});o.fn.ready=o.fn.init.prototype.ready=function(i){function s(){parseInt(o.fn.jquery)>2?setTimeout(()=>i.bind(document)(o)):i.bind(document)(o)}return"function"==typeof i&&(t.realDomReadyFired?!t.userActionTriggered||t.fauxDomReadyFired?s():e["rocket-DOMContentLoaded"].push(s):e.DOMContentLoaded.push(s)),this},s("on"),s("one"),s("off"),t.allJQueries.push(o)}e=o}t.allJQueries=[],o(window.jQuery),Object.defineProperty(window,"jQuery",{get:()=>e,set(t){o(t)}})}P(){const t=new Map;document.write=document.writeln=function(e){const i=document.currentScript,o=document.createRange(),s=i.parentElement;let n=t.get(i);void 0===n&&(n=i.nextSibling,t.set(i,n));const c=document.createDocumentFragment();o.setStart(c,0),c.appendChild(o.createContextualFragment(e)),s.insertBefore(c,n)}}async R(){return new Promise(t=>{this.userActionTriggered?t():this.onFirstUserAction=t})}async L(){return new Promise(t=>{document.addEventListener("DOMContentLoaded",()=>{this.realDomReadyFired=!0,t()},{isRocket:!0})})}async j(){return this.realWindowLoadedFired?Promise.resolve():new Promise(t=>{window.addEventListener("load",t,{isRocket:!0})})}M(){this.pendingScripts=[];this.scriptsMutationObserver=new MutationObserver(t=>{for(const e of t)e.addedNodes.forEach(t=>{"SCRIPT"!==t.tagName||!t.src||t.noModule||t.isWPRocket||this.pendingScripts.push({script:t,promise:new Promise(e=>{const i=()=>{const i=this.pendingScripts.findIndex(e=>e.script===t);i>=0&&this.pendingScripts.splice(i,1),e()};t.addEventListener("load",i,{isRocket:!0}),t.addEventListener("error",i,{isRocket:!0}),setTimeout(i,1e3)})})})}),this.scriptsMutationObserver.observe(document,{childList:!0,subtree:!0})}async F(){await this.X(),this.pendingScripts.length?(await this.pendingScripts[0].promise,await this.F()):this.scriptsMutationObserver.disconnect()}D(){this.delayedScripts={normal:[],async:[],defer:[]},document.querySelectorAll("script[type$=rocketlazyloadscript]").forEach(t=>{t.hasAttribute("data-rocket-src")?t.hasAttribute("async")&&!1!==t.async?this.delayedScripts.async.push(t):t.hasAttribute("defer")&&!1!==t.defer||"module"===t.getAttribute("data-rocket-type")?this.delayedScripts.defer.push(t):this.delayedScripts.normal.push(t):this.delayedScripts.normal.push(t)})}async _(){await this.L();let t=[];document.querySelectorAll("script[type$=rocketlazyloadscript][data-rocket-src]").forEach(e=>{let i=e.getAttribute("data-rocket-src");if(i&&!i.startsWith("data:")){i.startsWith("//")&&(i=location.protocol+i);try{const o=new URL(i).origin;o!==location.origin&&t.push({src:o,crossOrigin:e.crossOrigin||"module"===e.getAttribute("data-rocket-type")})}catch(t){}}}),t=[...new Map(t.map(t=>[JSON.stringify(t),t])).values()],this.Y(t,"preconnect")}async G(t){if(await this.K(),!0!==t.noModule||!("noModule"in HTMLScriptElement.prototype))return new Promise(e=>{let i;function o(){(i||t).setAttribute("data-rocket-status","executed"),e()}try{if(navigator.userAgent.includes("Firefox/")||""===navigator.vendor||this.CSPIssue)i=document.createElement("script"),[...t.attributes].forEach(t=>{let e=t.nodeName;"type"!==e&&("data-rocket-type"===e&&(e="type"),"data-rocket-src"===e&&(e="src"),i.setAttribute(e,t.nodeValue))}),t.text&&(i.text=t.text),t.nonce&&(i.nonce=t.nonce),i.hasAttribute("src")?(i.addEventListener("load",o,{isRocket:!0}),i.addEventListener("error",()=>{i.setAttribute("data-rocket-status","failed-network"),e()},{isRocket:!0}),setTimeout(()=>{i.isConnected||e()},1)):(i.text=t.text,o()),i.isWPRocket=!0,t.parentNode.replaceChild(i,t);else{const i=t.getAttribute("data-rocket-type"),s=t.getAttribute("data-rocket-src");i?(t.type=i,t.removeAttribute("data-rocket-type")):t.removeAttribute("type"),t.addEventListener("load",o,{isRocket:!0}),t.addEventListener("error",i=>{this.CSPIssue&&i.target.src.startsWith("data:")?(console.log("WPRocket: CSP fallback activated"),t.removeAttribute("src"),this.G(t).then(e)):(t.setAttribute("data-rocket-status","failed-network"),e())},{isRocket:!0}),s?(t.fetchPriority="high",t.removeAttribute("data-rocket-src"),t.src=s):t.src="data:text/javascript;base64,"+window.btoa(unescape(encodeURIComponent(t.text)))}}catch(i){t.setAttribute("data-rocket-status","failed-transform"),e()}});t.setAttribute("data-rocket-status","skipped")}async C(t){const e=t.shift();return e?(e.isConnected&&await this.G(e),this.C(t)):Promise.resolve()}O(){this.Y([...this.delayedScripts.normal,...this.delayedScripts.defer,...this.delayedScripts.async],"preload")}Y(t,e){this.trash=this.trash||[];let i=!0;var o=document.createDocumentFragment();t.forEach(t=>{const s=t.getAttribute&&t.getAttribute("data-rocket-src")||t.src;if(s&&!s.startsWith("data:")){const n=document.createElement("link");n.href=s,n.rel=e,"preconnect"!==e&&(n.as="script",n.fetchPriority=i?"high":"low"),t.getAttribute&&"module"===t.getAttribute("data-rocket-type")&&(n.crossOrigin=!0),t.crossOrigin&&(n.crossOrigin=t.crossOrigin),t.integrity&&(n.integrity=t.integrity),t.nonce&&(n.nonce=t.nonce),o.appendChild(n),this.trash.push(n),i=!1}}),document.head.appendChild(o)}W(){this.trash.forEach(t=>t.remove())}async T(){try{document.readyState="interactive"}catch(t){}this.fauxDomReadyFired=!0;try{await this.K(),this.J(document,"readystatechange"),document.dispatchEvent(new Event("rocket-readystatechange")),await this.K(),document.rocketonreadystatechange&&document.rocketonreadystatechange(),await this.K(),this.J(document,"DOMContentLoaded"),document.dispatchEvent(new Event("rocket-DOMContentLoaded")),await this.K(),this.J(window,"DOMContentLoaded"),window.dispatchEvent(new Event("rocket-DOMContentLoaded"))}catch(t){console.error(t)}}async A(){try{document.readyState="complete"}catch(t){}try{await this.K(),this.J(document,"readystatechange"),document.dispatchEvent(new Event("rocket-readystatechange")),await this.K(),document.rocketonreadystatechange&&document.rocketonreadystatechange(),await this.K(),this.J(window,"load"),window.dispatchEvent(new Event("rocket-load")),await this.K(),window.rocketonload&&window.rocketonload(),await this.K(),this.allJQueries.forEach(t=>t(window).trigger("rocket-jquery-load")),await this.K(),this.J(window,"pageshow");const t=new Event("rocket-pageshow");t.persisted=this.persisted,window.dispatchEvent(t),await this.K(),window.rocketonpageshow&&window.rocketonpageshow({persisted:this.persisted})}catch(t){console.error(t)}}async K(){Date.now()-this.lastBreath>45&&(await this.X(),this.lastBreath=Date.now())}async X(){return document.hidden?new Promise(t=>setTimeout(t)):new Promise(t=>requestAnimationFrame(t))}B(t,e=window){return e===document&&"readystatechange"===t||(e===document&&"DOMContentLoaded"===t||(e===window&&"DOMContentLoaded"===t||(e===window&&"load"===t||e===window&&"pageshow"===t)))}static run(){(new RocketLazyLoadScripts).t()}}RocketLazyLoadScripts.run()})();
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- WP_HEAD() START -->
+
+
+
+<!-- Search Engine Optimization by Rank Math PRO - https://rankmath.com/ -->
+<title>Aira&#039;s Performance Marketing Blog</title>
+<link data-rocket-prefetch href="https://s.pinimg.com" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://bat.bing.com" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://snap.licdn.com" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://static.ads-twitter.com" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://www.googletagmanager.com" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://fonts.googleapis.com" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://floyd-thirtyseven.aira.net" rel="dns-prefetch">
+<link data-rocket-prefetch href="https://consent.cookiebot.com" rel="dns-prefetch">
+<link data-rocket-preload as="style" href="https://fonts.googleapis.com/css?family=Open%20Sans%3A100%2C200%2C300%2C400%2C500%2C600%2C700%2C800%2C900%7CSource%20Sans%20Pro%3A100%2C200%2C300%2C400%2C500%2C600%2C700%2C800%2C900&#038;display=swap" rel="preload">
+<link href="https://fonts.googleapis.com/css?family=Open%20Sans%3A100%2C200%2C300%2C400%2C500%2C600%2C700%2C800%2C900%7CSource%20Sans%20Pro%3A100%2C200%2C300%2C400%2C500%2C600%2C700%2C800%2C900&#038;display=swap" media="print" onload="this.media=&#039;all&#039;" rel="stylesheet">
+<noscript data-wpr-hosted-gf-parameters=""><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open%20Sans%3A100%2C200%2C300%2C400%2C500%2C600%2C700%2C800%2C900%7CSource%20Sans%20Pro%3A100%2C200%2C300%2C400%2C500%2C600%2C700%2C800%2C900&#038;display=swap"></noscript><link rel="preload" data-rocket-preload as="image" href="https://aira.net/wp-content/uploads/2025/04/Aira-SEO-in-2025-WIP1@2x-768x512.png" fetchpriority="high">
+<meta name="description" content="A little light reading. A lot of experience. Your go-to for performance marketing tips, ideas and advice."/>
+<meta name="robots" content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"/>
+<link rel="canonical" href="https://aira.net/blog/" />
+<meta property="og:locale" content="en_GB" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Aira&#039;s Performance Marketing Blog" />
+<meta property="og:description" content="A little light reading. A lot of experience. Your go-to for performance marketing tips, ideas and advice." />
+<meta property="og:url" content="https://aira.net/blog/" />
+<meta property="og:site_name" content="Aira" />
+<meta property="og:updated_time" content="2025-07-10T12:30:20+00:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Aira&#039;s Performance Marketing Blog" />
+<meta name="twitter:description" content="A little light reading. A lot of experience. Your go-to for performance marketing tips, ideas and advice." />
+<meta name="twitter:site" content="@https://twitter.com/airadigital" />
+<meta name="twitter:creator" content="@https://twitter.com/airadigital" />
+<meta name="twitter:label1" content="Time to read" />
+<meta name="twitter:data1" content="Less than a minute" />
+<!-- /Rank Math WordPress SEO plugin -->
+
+<link href='https://fonts.gstatic.com' crossorigin rel='preconnect' />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://aira.net/wp-json/oembed/1.0/embed?url=https%3A%2F%2Faira.net%2Fblog%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://aira.net/wp-json/oembed/1.0/embed?url=https%3A%2F%2Faira.net%2Fblog%2F&#038;format=xml" />
+<style id='wp-img-auto-sizes-contain-inline-css' type='text/css'>
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id='wp-block-library-inline-css' type='text/css'>
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}.has-text-align-center{text-align:center}.has-text-align-left{text-align:left}.has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-wrap:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style*=border-top-color]){border-top-style:solid}html :where([style*=border-right-color]){border-right-style:solid}html :where([style*=border-bottom-color]){border-bottom-style:solid}html :where([style*=border-left-color]){border-left-style:solid}html :where([style*=border-width]){border-style:solid}html :where([style*=border-top-width]){border-top-style:solid}html :where([style*=border-right-width]){border-right-style:solid}html :where([style*=border-bottom-width]){border-bottom-style:solid}html :where([style*=border-left-width]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=wp-block-library-inline-css */
+</style>
+<style id='wp-block-heading-inline-css' type='text/css'>
+h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-background,h3:where(.wp-block-heading).has-background,h4:where(.wp-block-heading).has-background,h5:where(.wp-block-heading).has-background,h6:where(.wp-block-heading).has-background{padding:1.25em 2.375em}h1.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h1.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h2.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h2.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h3.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h3.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h4.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h4.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h5.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h5.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h6.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h6.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]){rotate:180deg}
+/*# sourceURL=https://aira.net/wp-includes/blocks/heading/style.min.css */
+</style>
+<style id='wp-block-paragraph-inline-css' type='text/css'>
+.is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.has-drop-cap:not(:focus):first-letter{float:left;font-size:8.4em;font-style:normal;font-weight:100;line-height:.68;margin:.05em .1em 0 0;text-transform:uppercase}body.rtl .has-drop-cap:not(:focus):first-letter{float:none;margin-left:.1em}p.has-drop-cap.has-background{overflow:hidden}:root :where(p.has-background){padding:1.25em 2.375em}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}p.has-text-align-left[style*="writing-mode:vertical-lr"],p.has-text-align-right[style*="writing-mode:vertical-rl"]{rotate:180deg}
+/*# sourceURL=https://aira.net/wp-includes/blocks/paragraph/style.min.css */
+</style>
+<style id='wp-block-table-inline-css' type='text/css'>
+.wp-block-table{overflow-x:auto}.wp-block-table table{border-collapse:collapse;width:100%}.wp-block-table thead{border-bottom:3px solid}.wp-block-table tfoot{border-top:3px solid}.wp-block-table td,.wp-block-table th{border:1px solid;padding:.5em}.wp-block-table .has-fixed-layout{table-layout:fixed;width:100%}.wp-block-table .has-fixed-layout td,.wp-block-table .has-fixed-layout th{word-break:break-word}.wp-block-table.aligncenter,.wp-block-table.alignleft,.wp-block-table.alignright{display:table;width:auto}.wp-block-table.aligncenter td,.wp-block-table.aligncenter th,.wp-block-table.alignleft td,.wp-block-table.alignleft th,.wp-block-table.alignright td,.wp-block-table.alignright th{word-break:break-word}.wp-block-table .has-subtle-light-gray-background-color{background-color:#f3f4f5}.wp-block-table .has-subtle-pale-green-background-color{background-color:#e9fbe5}.wp-block-table .has-subtle-pale-blue-background-color{background-color:#e7f5fe}.wp-block-table .has-subtle-pale-pink-background-color{background-color:#fcf0ef}.wp-block-table.is-style-stripes{background-color:initial;border-collapse:inherit;border-spacing:0}.wp-block-table.is-style-stripes tbody tr:nth-child(odd){background-color:#f0f0f0}.wp-block-table.is-style-stripes.has-subtle-light-gray-background-color tbody tr:nth-child(odd){background-color:#f3f4f5}.wp-block-table.is-style-stripes.has-subtle-pale-green-background-color tbody tr:nth-child(odd){background-color:#e9fbe5}.wp-block-table.is-style-stripes.has-subtle-pale-blue-background-color tbody tr:nth-child(odd){background-color:#e7f5fe}.wp-block-table.is-style-stripes.has-subtle-pale-pink-background-color tbody tr:nth-child(odd){background-color:#fcf0ef}.wp-block-table.is-style-stripes td,.wp-block-table.is-style-stripes th{border-color:#0000}.wp-block-table.is-style-stripes{border-bottom:1px solid #f0f0f0}.wp-block-table .has-border-color td,.wp-block-table .has-border-color th,.wp-block-table .has-border-color tr,.wp-block-table .has-border-color>*{border-color:inherit}.wp-block-table table[style*=border-top-color] tr:first-child,.wp-block-table table[style*=border-top-color] tr:first-child td,.wp-block-table table[style*=border-top-color] tr:first-child th,.wp-block-table table[style*=border-top-color]>*,.wp-block-table table[style*=border-top-color]>* td,.wp-block-table table[style*=border-top-color]>* th{border-top-color:inherit}.wp-block-table table[style*=border-top-color] tr:not(:first-child){border-top-color:initial}.wp-block-table table[style*=border-right-color] td:last-child,.wp-block-table table[style*=border-right-color] th,.wp-block-table table[style*=border-right-color] tr,.wp-block-table table[style*=border-right-color]>*{border-right-color:inherit}.wp-block-table table[style*=border-bottom-color] tr:last-child,.wp-block-table table[style*=border-bottom-color] tr:last-child td,.wp-block-table table[style*=border-bottom-color] tr:last-child th,.wp-block-table table[style*=border-bottom-color]>*,.wp-block-table table[style*=border-bottom-color]>* td,.wp-block-table table[style*=border-bottom-color]>* th{border-bottom-color:inherit}.wp-block-table table[style*=border-bottom-color] tr:not(:last-child){border-bottom-color:initial}.wp-block-table table[style*=border-left-color] td:first-child,.wp-block-table table[style*=border-left-color] th,.wp-block-table table[style*=border-left-color] tr,.wp-block-table table[style*=border-left-color]>*{border-left-color:inherit}.wp-block-table table[style*=border-style] td,.wp-block-table table[style*=border-style] th,.wp-block-table table[style*=border-style] tr,.wp-block-table table[style*=border-style]>*{border-style:inherit}.wp-block-table table[style*=border-width] td,.wp-block-table table[style*=border-width] th,.wp-block-table table[style*=border-width] tr,.wp-block-table table[style*=border-width]>*{border-style:inherit;border-width:inherit}
+/*# sourceURL=https://aira.net/wp-includes/blocks/table/style.min.css */
+</style>
+
+<style id='classic-theme-styles-inline-css' type='text/css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+<style id='global-styles-inline-css' type='text/css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link data-minify="1" rel='stylesheet' id='oxygen-css' href='https://aira.net/wp-content/cache/min/1/wp-content/plugins/oxygen/component-framework/oxygen.css?ver=1773047036' type='text/css' media='all' />
+<script type="text/javascript" src="https://aira.net/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<link rel="https://api.w.org/" href="https://aira.net/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://aira.net/wp-json/wp/v2/pages/350" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://aira.net/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 6.9.4" />
+<link rel='shortlink' href='https://aira.net/?p=350' />
+<link data-minify="1" rel="stylesheet" href="https://aira.net/wp-content/cache/min/1/kff7iqj.css?ver=1773047036">
+
+<style>
+	@font-face {
+font-family:"museo";
+src:url("https://use.typekit.net/af/f7c91f/000000000000000000011b23/27/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n3&v=3") format("woff2"),url("https://use.typekit.net/af/f7c91f/000000000000000000011b23/27/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n3&v=3") format("woff"),url("https://use.typekit.net/af/f7c91f/000000000000000000011b23/27/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n3&v=3") format("opentype");
+font-display:auto;font-style:normal;font-weight:400;
+}
+
+</style>
+
+
+		<script type="rocketlazyloadscript">
+		(function(h,o,t,j,a,r){
+			h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+			h._hjSettings={hjid:5245347,hjsv:5};
+			a=o.getElementsByTagName('head')[0];
+			r=o.createElement('script');r.async=1;
+			r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+			a.appendChild(r);
+		})(window,document,'//static.hotjar.com/c/hotjar-','.js?sv=');
+		</script>
+		<!-- Google Tag Manager -->
+<script>
+setTimeout(function () {
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl+ '&gtm_auth=Fd2crs02BOWRaVeVw7y14Q&gtm_preview=env-5&gtm_cookies_win=x';f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WXKQMK');
+}, 2000);
+</script>
+<!-- End Google Tag Manager --><link rel="icon" href="https://aira.net/wp-content/uploads/2025/03/aira-logo-filled-bg-square-512-150x150.png" sizes="32x32" />
+<link rel="icon" href="https://aira.net/wp-content/uploads/2025/03/aira-logo-filled-bg-square-512-300x300.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://aira.net/wp-content/uploads/2025/03/aira-logo-filled-bg-square-512-300x300.png" />
+<meta name="msapplication-TileImage" content="https://aira.net/wp-content/uploads/2025/03/aira-logo-filled-bg-square-512-300x300.png" />
+<link data-minify="1" rel='stylesheet' id='oxygen-cache-9-css' href='https://aira.net/wp-content/cache/min/1/wp-content/uploads/oxygen/css/9.css?ver=1773047036' type='text/css' media='all' />
+<link data-minify="1" rel='stylesheet' id='oxygen-cache-144-css' href='https://aira.net/wp-content/cache/min/1/wp-content/uploads/oxygen/css/144.css?ver=1773047036' type='text/css' media='all' />
+<link data-minify="1" rel='stylesheet' id='oxygen-cache-3099-css' href='https://aira.net/wp-content/cache/min/1/wp-content/uploads/oxygen/css/3099.css?ver=1773048027' type='text/css' media='all' />
+<link data-minify="1" rel='stylesheet' id='oxygen-cache-8-css' href='https://aira.net/wp-content/cache/min/1/wp-content/uploads/oxygen/css/8.css?ver=1773047036' type='text/css' media='all' />
+<link data-minify="1" rel='stylesheet' id='oxygen-cache-352-css' href='https://aira.net/wp-content/cache/min/1/wp-content/uploads/oxygen/css/352.css?ver=1773049073' type='text/css' media='all' />
+<link data-minify="1" rel='stylesheet' id='oxygen-universal-styles-css' href='https://aira.net/wp-content/cache/min/1/wp-content/uploads/oxygen/css/universal.css?ver=1773047036' type='text/css' media='all' />
+<noscript><style id="rocket-lazyload-nojs-css">.rll-youtube-player, [data-lazy-src]{display:none !important;}</style></noscript><!-- END OF WP_HEAD() -->
+<link data-minify="1" rel='stylesheet' id='oxygen-aos-css' href='https://aira.net/wp-content/cache/min/1/wp-content/plugins/oxygen/component-framework/vendor/aos/aos.css?ver=1773047036' type='text/css' media='all' />
+<style id='core-block-supports-inline-css' type='text/css'>
+.wp-elements-a5f25845a011339acdd3f550581258b9 a:where(:not(.wp-element-button)){color:#216a82;}.wp-elements-6ef6926b84608c79ee1484479faa7bc1 a:where(:not(.wp-element-button)){color:#216a82;}.wp-elements-d01fd5383fdb3019b4107d9650c80294 a:where(:not(.wp-element-button)){color:#216a82;}
+/*# sourceURL=core-block-supports-inline-css */
+</style>
+
+<meta name="generator" content="WP Rocket 3.20.5" data-wpr-features="wpr_delay_js wpr_minify_js wpr_lazyload_images wpr_preconnect_external_domains wpr_oci wpr_minify_css wpr_desktop" /></head>
+<body data-rsssl=1 class="wp-singular page-template-default page page-id-350 wp-theme-oxygen-is-not-a-theme  wp-embed-responsive oxygen-body" >
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WXKQMK&gtm_auth=Fd2crs02BOWRaVeVw7y14Q&gtm_preview=env-5&gtm_cookies_win=x"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+
+
+						
+		<div id="-off-canvas-13-8" class="oxy-off-canvas  " ><div class="oxy-offcanvas_backdrop"></div><div id="-off-canvas-13-8-inner" class="offcanvas-inner oxy-inner-content" role="dialog" aria-label="offcanvas content" tabindex="0" data-start="false" data-click-outside="true" data-trigger-selector=".mobile-menu-trigger, .close-mobile-menu" data-esc="true" data-focus-selector=".offcanvas-inner" data-reset="400" data-hashclose="true" data-burger-sync="false" data-overflow="true" data-auto-aria="true" data-focus-trap="true" ><div id="div_block-61-8" class="ct-div-block c-full-width overflow-scroll-y-m" ><div id="div_block-32-8" class="ct-div-block padding-x-24 c-full-width flex-grow-1" ><div id="div_block-15-8" class="ct-div-block r-row-center r-mb-24 c-full-width" ><a id="link-60-8" class="ct-link" href="https://aira.net/" target="_self"  ><img  id="image-17-8" alt="" src="https://aira.net/wp-content/uploads/2021/06/Path-2822.svg" class="ct-image exclude-lazy-load"/></a><div id="div_block-18-8" class="ct-div-block r-row-center cursor-pointer close-mobile-menu" ><div id="fancy_icon-19-8" class="ct-fancy-icon mr-6" ><svg id="svg-fancy_icon-19-8"><use xlink:href="#Lineariconsicon-cross"></use></svg></div><div id="text_block-20-8" class="ct-text-block" >Menu</div></div></div><div id="div_block-35-8" class="ct-div-block line c-bg-light mb-12 c-full-width" ></div><div id="div_block-36-8" class="ct-div-block mb-12 c-full-width" >
+		<div id="header_slide_menu" class="oxy-slide-menu heading-font c-full-width " ><nav class="oxy-slide-menu_inner"  data-currentopen="disable" data-duration="300" data-collapse="disable" data-start="open" data-icon="Lineariconsicon-chevron-down" data-trigger-selector=".oxy-burger-trigger"><ul id="menu-main-menu" class="oxy-slide-menu_list"><li id="menu-item-14" class="header-mm__trigger mPS2id-ignore menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-14"><a>What We Do</a>
+<ul class="sub-menu">
+	<li id="menu-item-6627" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-6627"><a href="https://aira.net/organic-search/">Organic Search Agency</a>
+	<ul class="sub-menu">
+		<li id="menu-item-10" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10"><a href="https://aira.net/seo/">SEO Agency</a></li>
+		<li id="menu-item-7858" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7858"><a href="https://aira.net/digital-pr/">Digital PR</a></li>
+	</ul>
+</li>
+	<li id="menu-item-1005" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1005"><a href="https://aira.net/paid-media/">Paid Media Agency</a>
+	<ul class="sub-menu">
+		<li id="menu-item-3794" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3794"><a href="https://aira.net/paid-search/">PPC Agency</a></li>
+		<li id="menu-item-3793" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3793"><a href="https://aira.net/paid-social/">Paid Social</a></li>
+	</ul>
+</li>
+	<li id="menu-item-6549" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-6549"><a href="https://aira.net/crm-and-analytics/">CRM &amp; Analytics</a>
+	<ul class="sub-menu">
+		<li id="menu-item-7084" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7084"><a href="https://aira.net/inbound/hubspot-partner-agency/">HubSpot Partner Agency</a></li>
+		<li id="menu-item-7081" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7081"><a href="https://aira.net/cro/">CRO Agency</a></li>
+		<li id="menu-item-7082" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7082"><a href="https://aira.net/marketing-automation/">Marketing Automation Agency</a></li>
+		<li id="menu-item-7083" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7083"><a href="https://aira.net/inbound/">Inbound Marketing Agency</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li id="menu-item-1006" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1006"><a href="https://aira.net/about/">About</a>
+<ul class="sub-menu">
+	<li id="menu-item-1007" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1007"><a href="https://aira.net/about/">About</a></li>
+</ul>
+</li>
+<li id="menu-item-1009" class="menu-item menu-item-type-post_type_archive menu-item-object-case_studies menu-item-1009"><a href="https://aira.net/case-studies/">Case Studies</a></li>
+<li id="menu-item-1010" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-350 current_page_item menu-item-1010"><a href="https://aira.net/blog/" aria-current="page">Blog</a></li>
+<li id="menu-item-1011" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1011"><a href="https://aira.net/content-hub/">Content Hub</a></li>
+<li id="menu-item-7367" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7367"><a href="https://aira.net/mkgo/">MKGO</a></li>
+<li id="menu-item-2845" class="show-l menu-item menu-item-type-post_type menu-item-object-page menu-item-2845"><a href="https://aira.net/contact/">Get In Touch</a></li>
+</ul></nav></div>
+
+		</div><div id="div_block-39-8" class="ct-div-block mt-auto c-center c-full-width" ><div id="text_block-40-8" class="ct-text-block heading-font font-28 font-weight-900 text-blue max-width-300 mb-12" >Download our credentials deck.</div><a id="link_button-41-8" class="ct-link-button c-btn-main r-btn-with-arrow c-transition c-full-width r-mb-24" href="https://info.aira.net/credentials-presentation-aira" target="_blank"  >Pop it in my inbox.</a></div></div><div id="div_block-43-8" class="ct-div-block bg-green c-center c-heading-light heading-font font-weight-500 c-full-width" ><div id="div_block-44-8" class="ct-div-block r-row-center r-mb-24" ><img  id="image-48-8" alt="" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" class="ct-image mr-12" data-lazy-src="https://aira.net/wp-content/uploads/2021/06/Group-26-1.svg"/><noscript><img  id="image-48-8" alt="" src="https://aira.net/wp-content/uploads/2021/06/Group-26-1.svg" class="ct-image mr-12"/></noscript><div id="text_block-45-8" class="ct-text-block font-14 font-weight-700" >Save the date!</div></div><div id="div_block-46-8" class="ct-div-block" ><div id="text_block-47-8" class="ct-text-block max-width-200" ><b>MKGO 19th March 2022<br></b>Speakers, booze and food, say no more.</div></div></div></div></div></div>
+
+		<header id="_header-2-8" class="oxy-header-wrapper oxy-sticky-header oxy-overlay-header oxy-header" ><div id="_header_row-3-8" class="oxy-header-row" ><div class="oxy-header-container"><div id="_header_left-4-8" class="oxy-header-left" ><a id="link-59-8" class="ct-link" href="https://aira.net/"   ><img  id="image-11-8" alt="" src="https://aira.net/wp-content/uploads/2021/06/Aira-Logo-Green.svg" class="ct-image header-logo exclude-lazy-load" crossorigin=""/></a></div><div id="_header_center-5-8" class="oxy-header-center" >
+		<div id="-pro-menu-8-8" class="oxy-pro-menu heading-font hide-l " ><div class="oxy-pro-menu-mobile-open-icon " data-off-canvas-alignment=""><svg id="-pro-menu-8-8-open-icon"><use xlink:href="#FontAwesomeicon-ellipsis-v"></use></svg>Menu</div>
+
+                
+        <div class="oxy-pro-menu-container  oxy-pro-menu-dropdown-links-visible-on-mobile oxy-pro-menu-dropdown-links-toggle oxy-pro-menu-show-dropdown" data-aos-duration="400" 
+
+             data-oxy-pro-menu-dropdown-animation="zoom-in"
+             data-oxy-pro-menu-dropdown-animation-duration="0.4"
+             data-entire-parent-toggles-dropdown="true"
+
+             
+                          data-oxy-pro-menu-dropdown-animation-duration="0.4"
+             
+                          data-oxy-pro-menu-dropdown-links-on-mobile="toggle">
+             
+            <div class="menu-main-menu-container"><ul id="menu-main-menu-1" class="oxy-pro-menu-list"><li class="header-mm__trigger mPS2id-ignore menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-14"><a>What We Do</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-6627"><a href="https://aira.net/organic-search/">Organic Search Agency</a>
+	<ul class="sub-menu">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10"><a href="https://aira.net/seo/">SEO Agency</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7858"><a href="https://aira.net/digital-pr/">Digital PR</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1005"><a href="https://aira.net/paid-media/">Paid Media Agency</a>
+	<ul class="sub-menu">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3794"><a href="https://aira.net/paid-search/">PPC Agency</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3793"><a href="https://aira.net/paid-social/">Paid Social</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-6549"><a href="https://aira.net/crm-and-analytics/">CRM &amp; Analytics</a>
+	<ul class="sub-menu">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7084"><a href="https://aira.net/inbound/hubspot-partner-agency/">HubSpot Partner Agency</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7081"><a href="https://aira.net/cro/">CRO Agency</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7082"><a href="https://aira.net/marketing-automation/">Marketing Automation Agency</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7083"><a href="https://aira.net/inbound/">Inbound Marketing Agency</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1006"><a href="https://aira.net/about/">About</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1007"><a href="https://aira.net/about/">About</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type_archive menu-item-object-case_studies menu-item-1009"><a href="https://aira.net/case-studies/">Case Studies</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-350 current_page_item menu-item-1010"><a href="https://aira.net/blog/" aria-current="page">Blog</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1011"><a href="https://aira.net/content-hub/">Content Hub</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7367"><a href="https://aira.net/mkgo/">MKGO</a></li>
+<li class="show-l menu-item menu-item-type-post_type menu-item-object-page menu-item-2845"><a href="https://aira.net/contact/">Get In Touch</a></li>
+</ul></div>
+            <div class="oxy-pro-menu-mobile-close-icon"><svg id="svg--pro-menu-8-8"><use xlink:href="#FontAwesomeicon-close"></use></svg>close</div>
+
+        </div>
+
+        </div>
+
+		<script type="text/javascript">
+			jQuery('#-pro-menu-8-8 .oxy-pro-menu-show-dropdown .menu-item-has-children > a', 'body').each(function(){
+                jQuery(this).append('<div class="oxy-pro-menu-dropdown-icon-click-area"><svg class="oxy-pro-menu-dropdown-icon"><use xlink:href="#FontAwesomeicon-angle-down"></use></svg></div>');
+            });
+            jQuery('#-pro-menu-8-8 .oxy-pro-menu-show-dropdown .menu-item:not(.menu-item-has-children) > a', 'body').each(function(){
+                jQuery(this).append('<div class="oxy-pro-menu-dropdown-icon-click-area"></div>');
+            });			</script></div><div id="_header_right-6-8" class="oxy-header-right" ><div id="div_block-55-8" class="ct-div-block r-row-center mobile-menu-trigger show-l" ><img  id="image-57-8" alt="" src="https://aira.net/wp-content/uploads/2021/06/Group-1859.svg" class="ct-image mr-6 exclude-lazy-load"/><div id="text_block-58-8" class="ct-text-block" >Menu</div></div><a id="link_button-12-8" class="ct-link-button c-btn-main c-btn-m c-transition hide-l" href="https://aira.net/contact/"   >Get in touch</a></div></div></div></header>
+				<script type="text/javascript">
+			jQuery(document).ready(function() {
+				var selector = "#_header-2-8",
+					scrollval = parseInt("0");
+				if (!scrollval || scrollval < 1) {
+											jQuery("body").css("margin-top", jQuery(selector).outerHeight());
+						jQuery(selector).addClass("oxy-sticky-header-active");
+									}
+				else {
+					var scrollTopOld = 0;
+					jQuery(window).scroll(function() {
+						if (!jQuery('body').hasClass('oxy-nav-menu-prevent-overflow')) {
+							if (jQuery(this).scrollTop() > scrollval 
+																) {
+								if (
+																		!jQuery(selector).hasClass("oxy-sticky-header-active")) {
+									if (jQuery(selector).css('position')!='absolute') {
+										jQuery("body").css("margin-top", jQuery(selector).outerHeight());
+									}
+									jQuery(selector)
+										.addClass("oxy-sticky-header-active")
+																	}
+							}
+							else {
+								jQuery(selector)
+									.removeClass("oxy-sticky-header-fade-in")
+									.removeClass("oxy-sticky-header-active");
+								if (jQuery(selector).css('position')!='absolute') {
+									jQuery("body").css("margin-top", "");
+								}
+							}
+							scrollTopOld = jQuery(this).scrollTop();
+						}
+					})
+				}
+			});
+		</script><div id="div_block-69-8" class="ct-div-block header-mm c-full-width c-transition" ><div id="div_block-91-8" class="ct-div-block header-mm__inner" ><div id="div_block-89-8" class="ct-div-block header-mm__col c-full-width" ><a id="link_text-71-8" class="ct-link-text header-mm__link c-transition" href="#blended" target="_self"  ><span id="span-152-8" class="ct-span" >Blended Search</span></a><div id="_dynamic_list-99-8" class="oxy-dynamic-list header-mm__grid"><div id="div_block-100-8-1" class="ct-div-block header-mm__grid-col" data-id="div_block-100-8"><a id="link_text-103-8-1" class="ct-link-text header-mm__link c-transition" href="https://aira.net/organic-search/" target="_self" data-id="link_text-103-8"><span id="span-118-8-1" class="ct-span" data-id="span-118-8">Organic Search</span></a><div id="div_block-104-8-1" class="ct-div-block header-mm__menu-wrapper" data-id="div_block-104-8">
+		<div id="-slide-menu-105-8-1" class="oxy-slide-menu header-mm__menu " data-id="-slide-menu-105-8"><nav class="oxy-slide-menu_inner" data-currentopen="disable" data-duration="300" data-collapse="disable" data-start="open" data-icon="Lineariconsicon-chevron-down" data-trigger-selector=".oxy-burger-trigger"><ul id="menu-megamenu-organic-search-1" class="oxy-slide-menu_list" data-id="menu-megamenu-organic-search"><li id="menu-item-6760-1" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6760" data-id="menu-item-6760"><a href="https://aira.net/seo/">SEO</a></li>
+<li id="menu-item-7859-1" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7859" data-id="menu-item-7859"><a href="https://aira.net/digital-pr/">Digital PR</a></li>
+</ul></nav></div>
+
+		</div></div><div id="div_block-100-8-2" class="ct-div-block header-mm__grid-col" data-id="div_block-100-8"><a id="link_text-103-8-2" class="ct-link-text header-mm__link c-transition" href="https://aira.net/paid-media/" target="_self" data-id="link_text-103-8"><span id="span-118-8-2" class="ct-span" data-id="span-118-8">Paid Media</span></a><div id="div_block-104-8-2" class="ct-div-block header-mm__menu-wrapper" data-id="div_block-104-8">
+		<div id="-slide-menu-105-8-2" class="oxy-slide-menu header-mm__menu " data-id="-slide-menu-105-8"><nav class="oxy-slide-menu_inner" data-currentopen="disable" data-duration="300" data-collapse="disable" data-start="open" data-icon="Lineariconsicon-chevron-down" data-trigger-selector=".oxy-burger-trigger"><ul id="menu-megamenu-paid-media-2" class="oxy-slide-menu_list" data-id="menu-megamenu-paid-media"><li id="menu-item-6761-2" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-6761" data-id="menu-item-6761"><a href="https://aira.net/paid-search/">Paid Search</a>
+<ul class="sub-menu">
+	<li id="menu-item-6766-2" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6766" data-id="menu-item-6766"><a href="https://aira.net/paid-media/google-ads-agency/">Google</a></li>
+	<li id="menu-item-6767-2" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6767" data-id="menu-item-6767"><a href="https://aira.net/paid-media/microsoft-advertising/">Microsoft</a></li>
+</ul>
+</li>
+<li id="menu-item-6768-2" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-6768" data-id="menu-item-6768"><a href="https://aira.net/paid-social/">Paid Social</a>
+<ul class="sub-menu">
+	<li id="menu-item-6763-2" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6763" data-id="menu-item-6763"><a href="https://aira.net/paid-media/facebook-ads/">Meta</a></li>
+	<li id="menu-item-6764-2" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6764" data-id="menu-item-6764"><a href="https://aira.net/paid-media/linkedin-advertising-agency/">LinkedIn</a></li>
+	<li id="menu-item-6765-2" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6765" data-id="menu-item-6765"><a href="https://aira.net/paid-media/pinterest-advertising/">Pinterest</a></li>
+</ul>
+</li>
+</ul></nav></div>
+
+		</div></div><div id="div_block-100-8-3" class="ct-div-block header-mm__grid-col" data-id="div_block-100-8"><a id="link_text-103-8-3" class="ct-link-text header-mm__link c-transition" href="https://aira.net/crm-and-analytics/" target="_self" data-id="link_text-103-8"><span id="span-118-8-3" class="ct-span" data-id="span-118-8">CRM &amp; Analytics</span></a><div id="div_block-104-8-3" class="ct-div-block header-mm__menu-wrapper" data-id="div_block-104-8">
+		<div id="-slide-menu-105-8-3" class="oxy-slide-menu header-mm__menu " data-id="-slide-menu-105-8"><nav class="oxy-slide-menu_inner" data-currentopen="disable" data-duration="300" data-collapse="disable" data-start="open" data-icon="Lineariconsicon-chevron-down" data-trigger-selector=".oxy-burger-trigger"><ul id="menu-megamenu-crm-3" class="oxy-slide-menu_list" data-id="menu-megamenu-crm"><li id="menu-item-6770-3" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6770" data-id="menu-item-6770"><a href="https://aira.net/inbound/hubspot-partner-agency/">HubSpot Partner Agency</a></li>
+<li id="menu-item-6911-3" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6911" data-id="menu-item-6911"><a href="https://aira.net/cro/">Conversion Rate Optimisation</a></li>
+<li id="menu-item-6948-3" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6948" data-id="menu-item-6948"><a href="https://aira.net/marketing-automation/">Marketing Automation</a></li>
+<li id="menu-item-6769-3" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6769" data-id="menu-item-6769"><a href="https://aira.net/inbound/">Inbound Marketing</a></li>
+</ul></nav></div>
+
+		</div></div></div>
+</div><div id="div_block-92-8" class="ct-div-block header-mm__col c-full-width" ><img  id="image-93-8" alt="MKGO Icon" src="https://aira.net/wp-content/uploads/2025/08/mkgo-icon-300x300.png" class="ct-image r-mb-18" srcset="https://aira.net/wp-content/uploads/2025/08/mkgo-icon-300x300.png 300w, https://aira.net/wp-content/uploads/2025/08/mkgo-icon-150x150.png 150w" sizes="(max-width: 300px) 100vw, 300px" /><div id="text_block-98-8" class="ct-text-block font-weight-700 r-mb-18 line-h-1-2 c-full-width" ><span id="span-134-8" class="ct-span" >Join us at MKGO #8 - "The Future of Search"</span></div><div id="div_block-95-8" class="ct-div-block c-full-width" ><a id="link_button-96-8" class="ct-link-button c-btn-main c-transition c-full-width" href="https://aira.net/mkgo/" target="_blank"  ><span id="span-136-8" class="ct-span" >Learn More</span></a></div></div></div></div><main id="div_block-5-7" class="ct-div-block" ><section id="section-2-352" class=" ct-section c-bg-light c-center" ><div  class="ct-section-inner-wrap"><div id="div_block-3-352" class="ct-div-block c-full-width c-center" ><img  id="image-4-352" alt="" src="https://aira.net/wp-content/uploads/2021/08/Group-1733.svg" class="ct-image r-mb-24"/><h1 id="headline-5-352" class="ct-headline text-green c-h2 c-max-width-480">A little light reading.<br><span id="span-691-352" class="ct-span blurred-u-green" >A lot of experience.</span></h1></div></div></section><section id="section-7-352" class=" ct-section" ><div  class="ct-section-inner-wrap"><div id="div_block-8-352" class="ct-div-block c-full-width mb-60" ><div id="code_block-144-352" class="ct-code-block" ></div><div id="_dynamic_list-9-352" class="oxy-dynamic-list repeater-hide-pagination"><div id="div_block-10-352-1" class="ct-div-block" data-id="div_block-10-352"><a id="link-433-352-1" class="ct-link c-left c-full-width link-green c-transition" href="https://aira.net/blog/seo-in-2025-and-beyond/" target="_self" data-id="link-433-352"><div id="div_block-434-352-1" class="ct-div-block c-full-width c-stretch grid-gap-24 c-columns-m-1 c-columns-3-2" data-id="div_block-434-352"><div id="div_block-435-352-1" class="ct-div-block c-relative c-center r-center c-full-width bg-green bg-center-no-rep" style="background-image:url(https://aira.net/wp-content/uploads/2025/04/Aira-SEO-in-2025-WIP1@2x-768x512.png);background-size: cover;" data-id="div_block-435-352"><div id="div_block-843-352-1" class="ct-div-block r-row-center font-weight-700 font-20 c-heading-light ml-24 mt-24 pos-absolute r-left-0 top-0" data-id="div_block-843-352"><img id="image-844-352-1" alt="" src="https://aira.net/wp-content/uploads/2021/07/Path-2710.svg" class="ct-image mr-6" data-id="image-844-352"><div id="text_block-845-352-1" class="ct-text-block" data-id="text_block-845-352">Featured</div></div></div><div id="div_block-436-352-1" class="ct-div-block c-full-width padding-x-24 left-quote-remove-m" data-id="div_block-436-352"><div id="text_block-437-352-1" class="ct-text-block font-18 heading-font font-weight-900 r-mb-6" data-id="text_block-437-352"><span id="span-438-352-1" class="ct-span" data-id="span-438-352">How we&rsquo;re thinking about SEO in 2025</span></div><div id="shortcode-439-352-1" class="ct-shortcode grey-text font-weight-700 r-mb-24" data-id="shortcode-439-352">SEO</div><div id="text_block-440-352-1" class="ct-text-block c-text-dark mb-36" data-id="text_block-440-352"><span id="span-698-352-1" class="ct-span" data-id="span-698-352">While many fundamental principles of SEO have remained unchanged the landscape is always changing.&nbsp; Within the industry, we&rsquo;ve got used [&hellip;]</span></div><div id="div_block-442-352-1" class="ct-div-block mt-auto c-full-width r-row-between" data-id="div_block-442-352"><div id="text_block-441-352-1" class="ct-text-block font-14 font-weight-700 c-link-accent c-transition" data-id="text_block-441-352">Read More</div><div id="text_block-534-352-1" class="ct-text-block c-text-dark c-opacity-50 font-weight-500 heading-font font-14" data-id="text_block-534-352"><span id="span-536-352-1" class="ct-span" data-id="span-536-352">David Westby</span></div></div></div></div></a></div>                    
+                                            
+                                        
+                    </div>
+</div><div id="div_block-511-352" class="ct-div-block c-full-width grid-gap-102 gap-0-l c-columns-3-1 c-columns-l-1 c-stretch" ><div id="div_block-524-352" class="ct-div-block show-l" ><div id="div_block-525-352" class="ct-div-block c-full-width r-row-center mb-60 grid-gap-6 archive-fitlers-cont" ><div id="div_block-526-352" class="ct-div-block " ><div id="text_block-527-352" class="ct-text-block mb-30 heading-font grey-text font-20 font-weight-900" >Sort By</div><div id="shortcode-528-352" class="ct-shortcode c-full-width max-width-260 archive-drpdwn-facet" ><div class="facetwp-sort"></div></div></div><div id="div_block-529-352" class="ct-div-block " ><div id="text_block-530-352" class="ct-text-block mb-30 heading-font grey-text font-20 font-weight-900" >Topics</div><div id="shortcode-531-352" class="ct-shortcode fwp-categories-facet c-full-width max-width-260 archive-drpdwn-facet" ><div class="facetwp-facet facetwp-facet-categories_dropdown facetwp-type-dropdown" data-name="categories_dropdown" data-type="dropdown"></div></div></div></div></div><div id="div_block-508-352" class="ct-div-block c-full-width" ><div id="div_block-88-352" class="ct-div-block c-full-width mb-60" ><h2 id="headline-303-352" class="ct-headline c-h5 text-blue mb-30">Popular</h2><div id="code_block-119-352" class="ct-code-block" ></div><div id="_dynamic_list-89-352" class="oxy-dynamic-list r-columns-1 grid-gap-36 repeater-hide-pagination"><div id="div_block-90-352-1" class="ct-div-block" data-id="div_block-90-352"><div id="div_block-3309-352-1" class="ct-div-block c-full-width c-stretch grid-gap-24 c-columns-m-1 r-columns-300-1fr" data-id="div_block-3309-352"><a id="link-3310-352-1" class="ct-link c-left c-full-width c-stretch" href="https://aira.net/blog/what-are-the-differences-between-ppc-seo/" target="_self" data-id="link-3310-352"><div id="div_block-3311-352-1" class="ct-div-block c-relative c-center r-center c-full-width flex-grow-1" style="background-image:url(https://aira.net/wp-content/uploads/2021/08/differences-between-ppc-seo-768x513.png);background-size: cover;" data-id="div_block-3311-352"></div></a><div id="div_block-3312-352-1" class="ct-div-block c-full-width left-quote-line padding-x-24 left-quote-remove-m c-left" data-id="div_block-3312-352"><a id="link-3313-352-1" class="ct-link mb-12 link-green c-transition" href="https://aira.net/blog/what-are-the-differences-between-ppc-seo/" target="_self" data-id="link-3313-352"><div id="text_block-3314-352-1" class="ct-text-block font-18 heading-font font-weight-900 c-left" data-id="text_block-3314-352"><span id="span-3315-352-1" class="ct-span" data-id="span-3315-352">SEO vs. PPC: Which digital marketing strategy is right for you?</span></div></a><div id="shortcode-3316-352-1" class="ct-shortcode mb-12 grey-text font-weight-700" data-id="shortcode-3316-352">SEO</div><a id="link-3317-352-1" class="ct-link" href="https://aira.net/blog/what-are-the-differences-between-ppc-seo/" target="_blank" data-id="link-3317-352"><div id="text_block-3318-352-1" class="ct-text-block c-text-dark c-left" data-id="text_block-3318-352"><span id="span-3319-352-1" class="ct-span" data-id="span-3319-352">Two of the most powerful and widely used digital marketing strategy approaches are Search Engine Optimisation (SEO) and Pay-Per-Click (PPC) [&hellip;]</span></div></a><div id="div_block-3320-352-1" class="ct-div-block mt-auto c-full-width r-row-between mt-24" data-id="div_block-3320-352"><a id="link-3321-352-1" class="ct-link " href="https://aira.net/blog/what-are-the-differences-between-ppc-seo/" target="_self" data-id="link-3321-352"><div id="text_block-3322-352-1" class="ct-text-block font-14 font-weight-700 c-link-accent c-transition" data-id="text_block-3322-352">Read More</div></a><a id="link-3323-352-1" class="ct-link" href="https://aira.net/author/chloe-waightaira-net/" target="_self" data-id="link-3323-352"><div id="text_block-3324-352-1" class="ct-text-block c-text-dark c-opacity-50 font-weight-500 heading-font font-14" data-id="text_block-3324-352"><span id="span-3325-352-1" class="ct-span" data-id="span-3325-352">Chloe Waight</span></div></a></div></div></div></div><div id="div_block-90-352-2" class="ct-div-block" data-id="div_block-90-352"><div id="div_block-3309-352-2" class="ct-div-block c-full-width c-stretch grid-gap-24 c-columns-m-1 r-columns-300-1fr" data-id="div_block-3309-352"><a id="link-3310-352-2" class="ct-link c-left c-full-width c-stretch" href="https://aira.net/blog/sudden-drop-in-website-traffic/" target="_self" data-id="link-3310-352"><div id="div_block-3311-352-2" class="ct-div-block c-relative c-center r-center c-full-width flex-grow-1" style="background-image:url(https://aira.net/wp-content/uploads/2019/04/SEO-5@2x-768x512.png);background-size: cover;" data-id="div_block-3311-352"></div></a><div id="div_block-3312-352-2" class="ct-div-block c-full-width left-quote-line padding-x-24 left-quote-remove-m c-left" data-id="div_block-3312-352"><a id="link-3313-352-2" class="ct-link mb-12 link-green c-transition" href="https://aira.net/blog/sudden-drop-in-website-traffic/" target="_self" data-id="link-3313-352"><div id="text_block-3314-352-2" class="ct-text-block font-18 heading-font font-weight-900 c-left" data-id="text_block-3314-352"><span id="span-3315-352-2" class="ct-span" data-id="span-3315-352">11 Reasons Why You&rsquo;ve Seen a Sudden Drop in Website Traffic</span></div></a><div id="shortcode-3316-352-2" class="ct-shortcode mb-12 grey-text font-weight-700" data-id="shortcode-3316-352">SEO</div><a id="link-3317-352-2" class="ct-link" href="https://aira.net/blog/sudden-drop-in-website-traffic/" target="_blank" data-id="link-3317-352"><div id="text_block-3318-352-2" class="ct-text-block c-text-dark c-left" data-id="text_block-3318-352"><span id="span-3319-352-2" class="ct-span" data-id="span-3319-352">The most common cause of a sudden drop in website traffic is a recent search algorithm update. Penalties, redirects, incorrect [&hellip;]</span></div></a><div id="div_block-3320-352-2" class="ct-div-block mt-auto c-full-width r-row-between mt-24" data-id="div_block-3320-352"><a id="link-3321-352-2" class="ct-link " href="https://aira.net/blog/sudden-drop-in-website-traffic/" target="_self" data-id="link-3321-352"><div id="text_block-3322-352-2" class="ct-text-block font-14 font-weight-700 c-link-accent c-transition" data-id="text_block-3322-352">Read More</div></a><a id="link-3323-352-2" class="ct-link" href="https://aira.net/author/danielbrooks/" target="_self" data-id="link-3323-352"><div id="text_block-3324-352-2" class="ct-text-block c-text-dark c-opacity-50 font-weight-500 heading-font font-14" data-id="text_block-3324-352"><span id="span-3325-352-2" class="ct-span" data-id="span-3325-352">Dan Brooks</span></div></a></div></div></div></div>                    
+                                            
+                                        
+                    </div>
+</div><div id="latest_posts_container" class="ct-div-block c-full-width mb-90-l" ><h2 id="headline-305-352" class="ct-headline c-h5 text-blue mb-30">Latest</h2><div id="code_block-178-352" class="ct-code-block" ></div><div id="_dynamic_list-18-352" class="oxy-dynamic-list facetwp-template grid-gap-36 r-columns-1 repeater-hide-pagination mb-90 mb-60-l"><!--fwp-loop-->
+<div id="div_block-19-352-3" class="ct-div-block" data-id="div_block-19-352"><div id="div_block-3225-352-3" class="ct-div-block c-full-width c-stretch grid-gap-24 c-columns-m-1 r-columns-300-1fr" data-id="div_block-3225-352"><a id="link-3226-352-3" class="ct-link c-left c-full-width c-stretch" href="https://aira.net/blog/the-state-of-digital-pr-in-the-travel-industry-2026/" target="_self" data-id="link-3226-352"><div id="div_block-3227-352-3" class="ct-div-block c-relative c-center r-center c-full-width flex-grow-1" style="background-image:url(https://aira.net/wp-content/uploads/2026/01/Aira-SODPRR26-Header-Opt2@2x-768x257.png);background-size: cover;" data-id="div_block-3227-352"></div></a><div id="div_block-3228-352-3" class="ct-div-block c-full-width left-quote-line padding-x-24 left-quote-remove-m c-left" data-id="div_block-3228-352"><a id="link-3229-352-3" class="ct-link mb-12 link-green c-transition" href="https://aira.net/blog/the-state-of-digital-pr-in-the-travel-industry-2026/" target="_self" data-id="link-3229-352"><div id="text_block-3230-352-3" class="ct-text-block font-18 heading-font font-weight-900 c-left" data-id="text_block-3230-352"><span id="span-3231-352-3" class="ct-span" data-id="span-3231-352">The State of Digital PR in the Travel Industry 2026</span></div></a><div id="shortcode-3232-352-3" class="ct-shortcode mb-12 grey-text font-weight-700" data-id="shortcode-3232-352">Digital PR</div><a id="link-3233-352-3" class="ct-link" href="https://aira.net/blog/the-state-of-digital-pr-in-the-travel-industry-2026/" target="_blank" data-id="link-3233-352"><div id="text_block-3234-352-3" class="ct-text-block c-text-dark c-left" data-id="text_block-3234-352"><span id="span-3235-352-3" class="ct-span" data-id="span-3235-352">Executive summary The online landscape is changing rapidly, with AI-powered search, evolving trust signals and a change in consumer behaviours [&hellip;]</span></div></a><div id="div_block-3236-352-3" class="ct-div-block mt-auto c-full-width r-row-between mt-24" data-id="div_block-3236-352"><a id="link-3237-352-3" class="ct-link " href="https://aira.net/blog/the-state-of-digital-pr-in-the-travel-industry-2026/" target="_self" data-id="link-3237-352"><div id="text_block-3238-352-3" class="ct-text-block font-14 font-weight-700 c-link-accent c-transition" data-id="text_block-3238-352">Read More</div></a><a id="link-3239-352-3" class="ct-link" href="https://aira.net/author/chloe-osunsami/" target="_self" data-id="link-3239-352"><div id="text_block-3240-352-3" class="ct-text-block c-text-dark c-opacity-50 font-weight-500 heading-font font-14" data-id="text_block-3240-352"><span id="span-3241-352-3" class="ct-span" data-id="span-3241-352">Chloe Osunsami</span></div></a></div></div></div></div><div id="div_block-19-352-4" class="ct-div-block" data-id="div_block-19-352"><div id="div_block-3225-352-4" class="ct-div-block c-full-width c-stretch grid-gap-24 c-columns-m-1 r-columns-300-1fr" data-id="div_block-3225-352"><a id="link-3226-352-4" class="ct-link c-left c-full-width c-stretch" href="https://aira.net/blog/every-time-seo-has-died/" target="_self" data-id="link-3226-352"><div data-bg="https://aira.net/wp-content/uploads/2026/02/every-time-seo-has-died-optimised-768x565.jpg" id="div_block-3227-352-4" class="ct-div-block c-relative c-center r-center c-full-width flex-grow-1 rocket-lazyload" style="background-size: cover;" data-id="div_block-3227-352"></div></a><div id="div_block-3228-352-4" class="ct-div-block c-full-width left-quote-line padding-x-24 left-quote-remove-m c-left" data-id="div_block-3228-352"><a id="link-3229-352-4" class="ct-link mb-12 link-green c-transition" href="https://aira.net/blog/every-time-seo-has-died/" target="_self" data-id="link-3229-352"><div id="text_block-3230-352-4" class="ct-text-block font-18 heading-font font-weight-900 c-left" data-id="text_block-3230-352"><span id="span-3231-352-4" class="ct-span" data-id="span-3231-352">Every time SEO has died</span></div></a><div id="shortcode-3232-352-4" class="ct-shortcode mb-12 grey-text font-weight-700" data-id="shortcode-3232-352">SEO</div><a id="link-3233-352-4" class="ct-link" href="https://aira.net/blog/every-time-seo-has-died/" target="_blank" data-id="link-3233-352"><div id="text_block-3234-352-4" class="ct-text-block c-text-dark c-left" data-id="text_block-3234-352"><span id="span-3235-352-4" class="ct-span" data-id="span-3235-352">SEO is dead&hellip; again!&nbsp; The narrative that SEO is dead is nothing new; it's practically as old as the internet [&hellip;]</span></div></a><div id="div_block-3236-352-4" class="ct-div-block mt-auto c-full-width r-row-between mt-24" data-id="div_block-3236-352"><a id="link-3237-352-4" class="ct-link " href="https://aira.net/blog/every-time-seo-has-died/" target="_self" data-id="link-3237-352"><div id="text_block-3238-352-4" class="ct-text-block font-14 font-weight-700 c-link-accent c-transition" data-id="text_block-3238-352">Read More</div></a><a id="link-3239-352-4" class="ct-link" href="https://aira.net/author/mattbeswick/" target="_self" data-id="link-3239-352"><div id="text_block-3240-352-4" class="ct-text-block c-text-dark c-opacity-50 font-weight-500 heading-font font-14" data-id="text_block-3240-352"><span id="span-3241-352-4" class="ct-span" data-id="span-3241-352">Matt Beswick</span></div></a></div></div></div></div><div id="div_block-19-352-5" class="ct-div-block" data-id="div_block-19-352"><div id="div_block-3225-352-5" class="ct-div-block c-full-width c-stretch grid-gap-24 c-columns-m-1 r-columns-300-1fr" data-id="div_block-3225-352"><a id="link-3226-352-5" class="ct-link c-left c-full-width c-stretch" href="https://aira.net/blog/the-evolution-of-pr-why-digital-pr-matters/" target="_self" data-id="link-3226-352"><div data-bg="https://aira.net/wp-content/uploads/2026/01/Blog-Header-Generic@2x-1-1-768x513.png" id="div_block-3227-352-5" class="ct-div-block c-relative c-center r-center c-full-width flex-grow-1 rocket-lazyload" style="background-size: cover;" data-id="div_block-3227-352"></div></a><div id="div_block-3228-352-5" class="ct-div-block c-full-width left-quote-line padding-x-24 left-quote-remove-m c-left" data-id="div_block-3228-352"><a id="link-3229-352-5" class="ct-link mb-12 link-green c-transition" href="https://aira.net/blog/the-evolution-of-pr-why-digital-pr-matters/" target="_self" data-id="link-3229-352"><div id="text_block-3230-352-5" class="ct-text-block font-18 heading-font font-weight-900 c-left" data-id="text_block-3230-352"><span id="span-3231-352-5" class="ct-span" data-id="span-3231-352">The evolution of PR: Why Digital PR matters - from the early days of the internet to now</span></div></a><div id="shortcode-3232-352-5" class="ct-shortcode mb-12 grey-text font-weight-700" data-id="shortcode-3232-352">Digital PR</div><a id="link-3233-352-5" class="ct-link" href="https://aira.net/blog/the-evolution-of-pr-why-digital-pr-matters/" target="_blank" data-id="link-3233-352"><div id="text_block-3234-352-5" class="ct-text-block c-text-dark c-left" data-id="text_block-3234-352"><span id="span-3235-352-5" class="ct-span" data-id="span-3235-352">Today (in 2026), digital PR is a marketing strategy designed to earn brands coverage and links in the right places, [&hellip;]</span></div></a><div id="div_block-3236-352-5" class="ct-div-block mt-auto c-full-width r-row-between mt-24" data-id="div_block-3236-352"><a id="link-3237-352-5" class="ct-link " href="https://aira.net/blog/the-evolution-of-pr-why-digital-pr-matters/" target="_self" data-id="link-3237-352"><div id="text_block-3238-352-5" class="ct-text-block font-14 font-weight-700 c-link-accent c-transition" data-id="text_block-3238-352">Read More</div></a><a id="link-3239-352-5" class="ct-link" href="https://aira.net/author/chloe-osunsami/" target="_self" data-id="link-3239-352"><div id="text_block-3240-352-5" class="ct-text-block c-text-dark c-opacity-50 font-weight-500 heading-font font-14" data-id="text_block-3240-352"><span id="span-3241-352-5" class="ct-span" data-id="span-3241-352">Chloe Osunsami</span></div></a></div></div></div></div><div id="div_block-19-352-6" class="ct-div-block" data-id="div_block-19-352"><div id="div_block-3225-352-6" class="ct-div-block c-full-width c-stretch grid-gap-24 c-columns-m-1 r-columns-300-1fr" data-id="div_block-3225-352"><a id="link-3226-352-6" class="ct-link c-left c-full-width c-stretch" href="https://aira.net/blog/what-is-digital-pr/" target="_self" data-id="link-3226-352"><div data-bg="https://aira.net/wp-content/uploads/2025/12/truth-digital-pr-campaigns-1024x684-1-768x513.png" id="div_block-3227-352-6" class="ct-div-block c-relative c-center r-center c-full-width flex-grow-1 rocket-lazyload" style="background-size: cover;" data-id="div_block-3227-352"></div></a><div id="div_block-3228-352-6" class="ct-div-block c-full-width left-quote-line padding-x-24 left-quote-remove-m c-left" data-id="div_block-3228-352"><a id="link-3229-352-6" class="ct-link mb-12 link-green c-transition" href="https://aira.net/blog/what-is-digital-pr/" target="_self" data-id="link-3229-352"><div id="text_block-3230-352-6" class="ct-text-block font-18 heading-font font-weight-900 c-left" data-id="text_block-3230-352"><span id="span-3231-352-6" class="ct-span" data-id="span-3231-352">What is Digital PR? From strategy and tactics to measurement</span></div></a><div id="shortcode-3232-352-6" class="ct-shortcode mb-12 grey-text font-weight-700" data-id="shortcode-3232-352">Digital PR</div><a id="link-3233-352-6" class="ct-link" href="https://aira.net/blog/what-is-digital-pr/" target="_blank" data-id="link-3233-352"><div id="text_block-3234-352-6" class="ct-text-block c-text-dark c-left" data-id="text_block-3234-352"><span id="span-3235-352-6" class="ct-span" data-id="span-3235-352">What is digital PR?&nbsp; Digital PR (digital public relations), or sometimes known as online PR, is a marketing strategy designed [&hellip;]</span></div></a><div id="div_block-3236-352-6" class="ct-div-block mt-auto c-full-width r-row-between mt-24" data-id="div_block-3236-352"><a id="link-3237-352-6" class="ct-link " href="https://aira.net/blog/what-is-digital-pr/" target="_self" data-id="link-3237-352"><div id="text_block-3238-352-6" class="ct-text-block font-14 font-weight-700 c-link-accent c-transition" data-id="text_block-3238-352">Read More</div></a><a id="link-3239-352-6" class="ct-link" href="https://aira.net/author/chloe-osunsami/" target="_self" data-id="link-3239-352"><div id="text_block-3240-352-6" class="ct-text-block c-text-dark c-opacity-50 font-weight-500 heading-font font-14" data-id="text_block-3240-352"><span id="span-3241-352-6" class="ct-span" data-id="span-3241-352">Chloe Osunsami</span></div></a></div></div></div></div><div id="div_block-19-352-7" class="ct-div-block" data-id="div_block-19-352"><div id="div_block-3225-352-7" class="ct-div-block c-full-width c-stretch grid-gap-24 c-columns-m-1 r-columns-300-1fr" data-id="div_block-3225-352"><a id="link-3226-352-7" class="ct-link c-left c-full-width c-stretch" href="https://aira.net/blog/brighton-seo-2025/" target="_self" data-id="link-3226-352"><div data-bg="https://aira.net/wp-content/uploads/2023/03/SEO-4@2x-768x512.png" id="div_block-3227-352-7" class="ct-div-block c-relative c-center r-center c-full-width flex-grow-1 rocket-lazyload" style="background-size: cover;" data-id="div_block-3227-352"></div></a><div id="div_block-3228-352-7" class="ct-div-block c-full-width left-quote-line padding-x-24 left-quote-remove-m c-left" data-id="div_block-3228-352"><a id="link-3229-352-7" class="ct-link mb-12 link-green c-transition" href="https://aira.net/blog/brighton-seo-2025/" target="_self" data-id="link-3229-352"><div id="text_block-3230-352-7" class="ct-text-block font-18 heading-font font-weight-900 c-left" data-id="text_block-3230-352"><span id="span-3231-352-7" class="ct-span" data-id="span-3231-352">brightonSEO 2025 &amp; Our Key Takeaways</span></div></a><div id="shortcode-3232-352-7" class="ct-shortcode mb-12 grey-text font-weight-700" data-id="shortcode-3232-352">Events</div><a id="link-3233-352-7" class="ct-link" href="https://aira.net/blog/brighton-seo-2025/" target="_blank" data-id="link-3233-352"><div id="text_block-3234-352-7" class="ct-text-block c-text-dark c-left" data-id="text_block-3234-352"><span id="span-3235-352-7" class="ct-span" data-id="span-3235-352">A few weeks ago, I headed down to one of the biggest marketing events in the UK, brightonSEO and it [&hellip;]</span></div></a><div id="div_block-3236-352-7" class="ct-div-block mt-auto c-full-width r-row-between mt-24" data-id="div_block-3236-352"><a id="link-3237-352-7" class="ct-link " href="https://aira.net/blog/brighton-seo-2025/" target="_self" data-id="link-3237-352"><div id="text_block-3238-352-7" class="ct-text-block font-14 font-weight-700 c-link-accent c-transition" data-id="text_block-3238-352">Read More</div></a><a id="link-3239-352-7" class="ct-link" href="https://aira.net/author/holly-tester/" target="_self" data-id="link-3239-352"><div id="text_block-3240-352-7" class="ct-text-block c-text-dark c-opacity-50 font-weight-500 heading-font font-14" data-id="text_block-3240-352"><span id="span-3241-352-7" class="ct-span" data-id="span-3241-352">Holly Tester</span></div></a></div></div></div></div><div id="div_block-19-352-8" class="ct-div-block" data-id="div_block-19-352"><div id="div_block-3225-352-8" class="ct-div-block c-full-width c-stretch grid-gap-24 c-columns-m-1 r-columns-300-1fr" data-id="div_block-3225-352"><a id="link-3226-352-8" class="ct-link c-left c-full-width c-stretch" href="https://aira.net/blog/ppc-for-seo/" target="_self" data-id="link-3226-352"><div data-bg="https://aira.net/wp-content/uploads/2021/08/ppc-tablet-click-768x512.png" id="div_block-3227-352-8" class="ct-div-block c-relative c-center r-center c-full-width flex-grow-1 rocket-lazyload" style="background-size: cover;" data-id="div_block-3227-352"></div></a><div id="div_block-3228-352-8" class="ct-div-block c-full-width left-quote-line padding-x-24 left-quote-remove-m c-left" data-id="div_block-3228-352"><a id="link-3229-352-8" class="ct-link mb-12 link-green c-transition" href="https://aira.net/blog/ppc-for-seo/" target="_self" data-id="link-3229-352"><div id="text_block-3230-352-8" class="ct-text-block font-18 heading-font font-weight-900 c-left" data-id="text_block-3230-352"><span id="span-3231-352-8" class="ct-span" data-id="span-3231-352">PPC for SEO: How paid advertising should support an SEO campaign</span></div></a><div id="shortcode-3232-352-8" class="ct-shortcode mb-12 grey-text font-weight-700" data-id="shortcode-3232-352">SEO</div><a id="link-3233-352-8" class="ct-link" href="https://aira.net/blog/ppc-for-seo/" target="_blank" data-id="link-3233-352"><div id="text_block-3234-352-8" class="ct-text-block c-text-dark c-left" data-id="text_block-3234-352"><span id="span-3235-352-8" class="ct-span" data-id="span-3235-352">When you're trying to coax the maximum number of "right" eyeballs to your website, pay-per-click (PPC) and search engine optimisation [&hellip;]</span></div></a><div id="div_block-3236-352-8" class="ct-div-block mt-auto c-full-width r-row-between mt-24" data-id="div_block-3236-352"><a id="link-3237-352-8" class="ct-link " href="https://aira.net/blog/ppc-for-seo/" target="_self" data-id="link-3237-352"><div id="text_block-3238-352-8" class="ct-text-block font-14 font-weight-700 c-link-accent c-transition" data-id="text_block-3238-352">Read More</div></a><a id="link-3239-352-8" class="ct-link" href="https://aira.net/author/scott-partington/" target="_self" data-id="link-3239-352"><div id="text_block-3240-352-8" class="ct-text-block c-text-dark c-opacity-50 font-weight-500 heading-font font-14" data-id="text_block-3240-352"><span id="span-3241-352-8" class="ct-span" data-id="span-3241-352">Scott Partington</span></div></a></div></div></div></div><div id="div_block-19-352-9" class="ct-div-block" data-id="div_block-19-352"><div id="div_block-3225-352-9" class="ct-div-block c-full-width c-stretch grid-gap-24 c-columns-m-1 r-columns-300-1fr" data-id="div_block-3225-352"><a id="link-3226-352-9" class="ct-link c-left c-full-width c-stretch" href="https://aira.net/blog/content-distribution-strategy/" target="_self" data-id="link-3226-352"><div data-bg="https://aira.net/wp-content/uploads/2019/09/Aira-Effective-Content-Distribution-Strategy-blog-header@2x-768x512.png" id="div_block-3227-352-9" class="ct-div-block c-relative c-center r-center c-full-width flex-grow-1 rocket-lazyload" style="background-size: cover;" data-id="div_block-3227-352"></div></a><div id="div_block-3228-352-9" class="ct-div-block c-full-width left-quote-line padding-x-24 left-quote-remove-m c-left" data-id="div_block-3228-352"><a id="link-3229-352-9" class="ct-link mb-12 link-green c-transition" href="https://aira.net/blog/content-distribution-strategy/" target="_self" data-id="link-3229-352"><div id="text_block-3230-352-9" class="ct-text-block font-18 heading-font font-weight-900 c-left" data-id="text_block-3230-352"><span id="span-3231-352-9" class="ct-span" data-id="span-3231-352">How to Develop an Effective Content Distribution Strategy</span></div></a><div id="shortcode-3232-352-9" class="ct-shortcode mb-12 grey-text font-weight-700" data-id="shortcode-3232-352">Content Strategy</div><a id="link-3233-352-9" class="ct-link" href="https://aira.net/blog/content-distribution-strategy/" target="_blank" data-id="link-3233-352"><div id="text_block-3234-352-9" class="ct-text-block c-text-dark c-left" data-id="text_block-3234-352"><span id="span-3235-352-9" class="ct-span" data-id="span-3235-352">You&rsquo;ve poured your expertise into crafting that insightful blog post, that comprehensive guide, or that compelling video. You&rsquo;ve nailed the [&hellip;]</span></div></a><div id="div_block-3236-352-9" class="ct-div-block mt-auto c-full-width r-row-between mt-24" data-id="div_block-3236-352"><a id="link-3237-352-9" class="ct-link " href="https://aira.net/blog/content-distribution-strategy/" target="_self" data-id="link-3237-352"><div id="text_block-3238-352-9" class="ct-text-block font-14 font-weight-700 c-link-accent c-transition" data-id="text_block-3238-352">Read More</div></a><a id="link-3239-352-9" class="ct-link" href="https://aira.net/author/scott-partington/" target="_self" data-id="link-3239-352"><div id="text_block-3240-352-9" class="ct-text-block c-text-dark c-opacity-50 font-weight-500 heading-font font-14" data-id="text_block-3240-352"><span id="span-3241-352-9" class="ct-span" data-id="span-3241-352">Scott Partington</span></div></a></div></div></div></div><div id="div_block-19-352-10" class="ct-div-block" data-id="div_block-19-352"><div id="div_block-3225-352-10" class="ct-div-block c-full-width c-stretch grid-gap-24 c-columns-m-1 r-columns-300-1fr" data-id="div_block-3225-352"><a id="link-3226-352-10" class="ct-link c-left c-full-width c-stretch" href="https://aira.net/blog/inbound-marketing-strategy/" target="_self" data-id="link-3226-352"><div data-bg="https://aira.net/wp-content/uploads/2018/12/9-key-components-of-a-successful-inbound-marketing-strategy-768x513.png" id="div_block-3227-352-10" class="ct-div-block c-relative c-center r-center c-full-width flex-grow-1 rocket-lazyload" style="background-size: cover;" data-id="div_block-3227-352"></div></a><div id="div_block-3228-352-10" class="ct-div-block c-full-width left-quote-line padding-x-24 left-quote-remove-m c-left" data-id="div_block-3228-352"><a id="link-3229-352-10" class="ct-link mb-12 link-green c-transition" href="https://aira.net/blog/inbound-marketing-strategy/" target="_self" data-id="link-3229-352"><div id="text_block-3230-352-10" class="ct-text-block font-18 heading-font font-weight-900 c-left" data-id="text_block-3230-352"><span id="span-3231-352-10" class="ct-span" data-id="span-3231-352">8 Tactics for Creating an Effective Inbound Marketing Strategy In 2025</span></div></a><div id="shortcode-3232-352-10" class="ct-shortcode mb-12 grey-text font-weight-700" data-id="shortcode-3232-352">Inbound</div><a id="link-3233-352-10" class="ct-link" href="https://aira.net/blog/inbound-marketing-strategy/" target="_blank" data-id="link-3233-352"><div id="text_block-3234-352-10" class="ct-text-block c-text-dark c-left" data-id="text_block-3234-352"><span id="span-3235-352-10" class="ct-span" data-id="span-3235-352">What is Inbound Marketing? Inbound marketing is a strategy focused on growing a business by fostering meaningful, long-term relationships with [&hellip;]</span></div></a><div id="div_block-3236-352-10" class="ct-div-block mt-auto c-full-width r-row-between mt-24" data-id="div_block-3236-352"><a id="link-3237-352-10" class="ct-link " href="https://aira.net/blog/inbound-marketing-strategy/" target="_self" data-id="link-3237-352"><div id="text_block-3238-352-10" class="ct-text-block font-14 font-weight-700 c-link-accent c-transition" data-id="text_block-3238-352">Read More</div></a><a id="link-3239-352-10" class="ct-link" href="https://aira.net/author/tom-duxbury/" target="_self" data-id="link-3239-352"><div id="text_block-3240-352-10" class="ct-text-block c-text-dark c-opacity-50 font-weight-500 heading-font font-14" data-id="text_block-3240-352"><span id="span-3241-352-10" class="ct-span" data-id="span-3241-352">Tom Duxbury</span></div></a></div></div></div></div><div id="div_block-19-352-11" class="ct-div-block" data-id="div_block-19-352"><div id="div_block-3225-352-11" class="ct-div-block c-full-width c-stretch grid-gap-24 c-columns-m-1 r-columns-300-1fr" data-id="div_block-3225-352"><a id="link-3226-352-11" class="ct-link c-left c-full-width c-stretch" href="https://aira.net/blog/seo-for-websites-wanting-more-sales/" target="_self" data-id="link-3226-352"><div data-bg="https://aira.net/wp-content/uploads/2021/08/seo-hierarchy-768x513.png" id="div_block-3227-352-11" class="ct-div-block c-relative c-center r-center c-full-width flex-grow-1 rocket-lazyload" style="background-size: cover;" data-id="div_block-3227-352"></div></a><div id="div_block-3228-352-11" class="ct-div-block c-full-width left-quote-line padding-x-24 left-quote-remove-m c-left" data-id="div_block-3228-352"><a id="link-3229-352-11" class="ct-link mb-12 link-green c-transition" href="https://aira.net/blog/seo-for-websites-wanting-more-sales/" target="_self" data-id="link-3229-352"><div id="text_block-3230-352-11" class="ct-text-block font-18 heading-font font-weight-900 c-left" data-id="text_block-3230-352"><span id="span-3231-352-11" class="ct-span" data-id="span-3231-352">5 SEO Tips for Websites Wanting More Sales</span></div></a><div id="shortcode-3232-352-11" class="ct-shortcode mb-12 grey-text font-weight-700" data-id="shortcode-3232-352">SEO</div><a id="link-3233-352-11" class="ct-link" href="https://aira.net/blog/seo-for-websites-wanting-more-sales/" target="_blank" data-id="link-3233-352"><div id="text_block-3234-352-11" class="ct-text-block c-text-dark c-left" data-id="text_block-3234-352"><span id="span-3235-352-11" class="ct-span" data-id="span-3235-352">When we sit with businesses to figure out what they want to achieve with their marketing, it ultimately comes down [&hellip;]</span></div></a><div id="div_block-3236-352-11" class="ct-div-block mt-auto c-full-width r-row-between mt-24" data-id="div_block-3236-352"><a id="link-3237-352-11" class="ct-link " href="https://aira.net/blog/seo-for-websites-wanting-more-sales/" target="_self" data-id="link-3237-352"><div id="text_block-3238-352-11" class="ct-text-block font-14 font-weight-700 c-link-accent c-transition" data-id="text_block-3238-352">Read More</div></a><a id="link-3239-352-11" class="ct-link" href="https://aira.net/author/andrew-king/" target="_self" data-id="link-3239-352"><div id="text_block-3240-352-11" class="ct-text-block c-text-dark c-opacity-50 font-weight-500 heading-font font-14" data-id="text_block-3240-352"><span id="span-3241-352-11" class="ct-span" data-id="span-3241-352">Andrew King</span></div></a></div></div></div></div><div id="div_block-19-352-12" class="ct-div-block" data-id="div_block-19-352"><div id="div_block-3225-352-12" class="ct-div-block c-full-width c-stretch grid-gap-24 c-columns-m-1 r-columns-300-1fr" data-id="div_block-3225-352"><a id="link-3226-352-12" class="ct-link c-left c-full-width c-stretch" href="https://aira.net/blog/3-technical-seo-tips-to-help-your-site-rank/" target="_self" data-id="link-3226-352"><div data-bg="https://aira.net/wp-content/uploads/2021/08/technical-seo-768x513.png" id="div_block-3227-352-12" class="ct-div-block c-relative c-center r-center c-full-width flex-grow-1 rocket-lazyload" style="background-size: cover;" data-id="div_block-3227-352"></div></a><div id="div_block-3228-352-12" class="ct-div-block c-full-width left-quote-line padding-x-24 left-quote-remove-m c-left" data-id="div_block-3228-352"><a id="link-3229-352-12" class="ct-link mb-12 link-green c-transition" href="https://aira.net/blog/3-technical-seo-tips-to-help-your-site-rank/" target="_self" data-id="link-3229-352"><div id="text_block-3230-352-12" class="ct-text-block font-18 heading-font font-weight-900 c-left" data-id="text_block-3230-352"><span id="span-3231-352-12" class="ct-span" data-id="span-3231-352">3 Technical SEO Tips to Help Your Site Rank</span></div></a><div id="shortcode-3232-352-12" class="ct-shortcode mb-12 grey-text font-weight-700" data-id="shortcode-3232-352">SEO</div><a id="link-3233-352-12" class="ct-link" href="https://aira.net/blog/3-technical-seo-tips-to-help-your-site-rank/" target="_blank" data-id="link-3233-352"><div id="text_block-3234-352-12" class="ct-text-block c-text-dark c-left" data-id="text_block-3234-352"><span id="span-3235-352-12" class="ct-span" data-id="span-3235-352">There are few things I enjoy more than auditing a website, and fixing technical SEO issues that will help improve [&hellip;]</span></div></a><div id="div_block-3236-352-12" class="ct-div-block mt-auto c-full-width r-row-between mt-24" data-id="div_block-3236-352"><a id="link-3237-352-12" class="ct-link " href="https://aira.net/blog/3-technical-seo-tips-to-help-your-site-rank/" target="_self" data-id="link-3237-352"><div id="text_block-3238-352-12" class="ct-text-block font-14 font-weight-700 c-link-accent c-transition" data-id="text_block-3238-352">Read More</div></a><a id="link-3239-352-12" class="ct-link" href="https://aira.net/author/andrew-king/" target="_self" data-id="link-3239-352"><div id="text_block-3240-352-12" class="ct-text-block c-text-dark c-opacity-50 font-weight-500 heading-font font-14" data-id="text_block-3240-352"><span id="span-3241-352-12" class="ct-span" data-id="span-3241-352">Andrew King</span></div></a></div></div></div></div><div id="div_block-19-352-13" class="ct-div-block" data-id="div_block-19-352"><div id="div_block-3225-352-13" class="ct-div-block c-full-width c-stretch grid-gap-24 c-columns-m-1 r-columns-300-1fr" data-id="div_block-3225-352"><a id="link-3226-352-13" class="ct-link c-left c-full-width c-stretch" href="https://aira.net/blog/beginners-guide-to-google-dynamic-search-ads-dsa/" target="_self" data-id="link-3226-352"><div data-bg="https://aira.net/wp-content/uploads/2019/05/unnamed-5-768x512.png" id="div_block-3227-352-13" class="ct-div-block c-relative c-center r-center c-full-width flex-grow-1 rocket-lazyload" style="background-size: cover;" data-id="div_block-3227-352"></div></a><div id="div_block-3228-352-13" class="ct-div-block c-full-width left-quote-line padding-x-24 left-quote-remove-m c-left" data-id="div_block-3228-352"><a id="link-3229-352-13" class="ct-link mb-12 link-green c-transition" href="https://aira.net/blog/beginners-guide-to-google-dynamic-search-ads-dsa/" target="_self" data-id="link-3229-352"><div id="text_block-3230-352-13" class="ct-text-block font-18 heading-font font-weight-900 c-left" data-id="text_block-3230-352"><span id="span-3231-352-13" class="ct-span" data-id="span-3231-352">The Beginner's Guide to Google Dynamic Search Ads (DSA)</span></div></a><div id="shortcode-3232-352-13" class="ct-shortcode mb-12 grey-text font-weight-700" data-id="shortcode-3232-352">Paid Media</div><a id="link-3233-352-13" class="ct-link" href="https://aira.net/blog/beginners-guide-to-google-dynamic-search-ads-dsa/" target="_blank" data-id="link-3233-352"><div id="text_block-3234-352-13" class="ct-text-block c-text-dark c-left" data-id="text_block-3234-352"><span id="span-3235-352-13" class="ct-span" data-id="span-3235-352">Dynamic Search Ads have been around since October of 2011. They are a powerful tool to use in your paid [&hellip;]</span></div></a><div id="div_block-3236-352-13" class="ct-div-block mt-auto c-full-width r-row-between mt-24" data-id="div_block-3236-352"><a id="link-3237-352-13" class="ct-link " href="https://aira.net/blog/beginners-guide-to-google-dynamic-search-ads-dsa/" target="_self" data-id="link-3237-352"><div id="text_block-3238-352-13" class="ct-text-block font-14 font-weight-700 c-link-accent c-transition" data-id="text_block-3238-352">Read More</div></a><a id="link-3239-352-13" class="ct-link" href="https://aira.net/author/chloe-waightaira-net/" target="_self" data-id="link-3239-352"><div id="text_block-3240-352-13" class="ct-text-block c-text-dark c-opacity-50 font-weight-500 heading-font font-14" data-id="text_block-3240-352"><span id="span-3241-352-13" class="ct-span" data-id="span-3241-352">Chloe Waight</span></div></a></div></div></div></div><div id="div_block-19-352-14" class="ct-div-block" data-id="div_block-19-352"><div id="div_block-3225-352-14" class="ct-div-block c-full-width c-stretch grid-gap-24 c-columns-m-1 r-columns-300-1fr" data-id="div_block-3225-352"><a id="link-3226-352-14" class="ct-link c-left c-full-width c-stretch" href="https://aira.net/blog/crafting-digital-pr-thats-both-link-worthy-and-helpful/" target="_self" data-id="link-3226-352"><div data-bg="https://aira.net/wp-content/uploads/2025/04/crafting-digital-pr-thats-both-link-worthy-and-helpful-header-768x513.png" id="div_block-3227-352-14" class="ct-div-block c-relative c-center r-center c-full-width flex-grow-1 rocket-lazyload" style="background-size: cover;" data-id="div_block-3227-352"></div></a><div id="div_block-3228-352-14" class="ct-div-block c-full-width left-quote-line padding-x-24 left-quote-remove-m c-left" data-id="div_block-3228-352"><a id="link-3229-352-14" class="ct-link mb-12 link-green c-transition" href="https://aira.net/blog/crafting-digital-pr-thats-both-link-worthy-and-helpful/" target="_self" data-id="link-3229-352"><div id="text_block-3230-352-14" class="ct-text-block font-18 heading-font font-weight-900 c-left" data-id="text_block-3230-352"><span id="span-3231-352-14" class="ct-span" data-id="span-3231-352">Beyond the Link: Crafting Digital PR That's Both Link-worthy and Helpful</span></div></a><div id="shortcode-3232-352-14" class="ct-shortcode mb-12 grey-text font-weight-700" data-id="shortcode-3232-352">Digital PR</div><a id="link-3233-352-14" class="ct-link" href="https://aira.net/blog/crafting-digital-pr-thats-both-link-worthy-and-helpful/" target="_blank" data-id="link-3233-352"><div id="text_block-3234-352-14" class="ct-text-block c-text-dark c-left" data-id="text_block-3234-352"><span id="span-3235-352-14" class="ct-span" data-id="span-3235-352">How to create content that&rsquo;s both link-worthy and helpful As digital marketing continues to evolve, the quest for quality backlinks [&hellip;]</span></div></a><div id="div_block-3236-352-14" class="ct-div-block mt-auto c-full-width r-row-between mt-24" data-id="div_block-3236-352"><a id="link-3237-352-14" class="ct-link " href="https://aira.net/blog/crafting-digital-pr-thats-both-link-worthy-and-helpful/" target="_self" data-id="link-3237-352"><div id="text_block-3238-352-14" class="ct-text-block font-14 font-weight-700 c-link-accent c-transition" data-id="text_block-3238-352">Read More</div></a><a id="link-3239-352-14" class="ct-link" href="https://aira.net/author/alex-fiskeaira-net/" target="_self" data-id="link-3239-352"><div id="text_block-3240-352-14" class="ct-text-block c-text-dark c-opacity-50 font-weight-500 heading-font font-14" data-id="text_block-3240-352"><span id="span-3241-352-14" class="ct-span" data-id="span-3241-352">Alex Fiske</span></div></a></div></div></div></div><div id="div_block-19-352-15" class="ct-div-block" data-id="div_block-19-352"><div id="div_block-3225-352-15" class="ct-div-block c-full-width c-stretch grid-gap-24 c-columns-m-1 r-columns-300-1fr" data-id="div_block-3225-352"><a id="link-3226-352-15" class="ct-link c-left c-full-width c-stretch" href="https://aira.net/blog/how-to-get-quality-website-traffic/" target="_self" data-id="link-3226-352"><div data-bg="https://aira.net/wp-content/uploads/2019/09/How-to-Get-Quality-Website-Traffic_-header@2x-768x513.png" id="div_block-3227-352-15" class="ct-div-block c-relative c-center r-center c-full-width flex-grow-1 rocket-lazyload" style="background-size: cover;" data-id="div_block-3227-352"></div></a><div id="div_block-3228-352-15" class="ct-div-block c-full-width left-quote-line padding-x-24 left-quote-remove-m c-left" data-id="div_block-3228-352"><a id="link-3229-352-15" class="ct-link mb-12 link-green c-transition" href="https://aira.net/blog/how-to-get-quality-website-traffic/" target="_self" data-id="link-3229-352"><div id="text_block-3230-352-15" class="ct-text-block font-18 heading-font font-weight-900 c-left" data-id="text_block-3230-352"><span id="span-3231-352-15" class="ct-span" data-id="span-3231-352">How to Get Quality Website Traffic</span></div></a><div id="shortcode-3232-352-15" class="ct-shortcode mb-12 grey-text font-weight-700" data-id="shortcode-3232-352">Digital Marketing</div><a id="link-3233-352-15" class="ct-link" href="https://aira.net/blog/how-to-get-quality-website-traffic/" target="_blank" data-id="link-3233-352"><div id="text_block-3234-352-15" class="ct-text-block c-text-dark c-left" data-id="text_block-3234-352"><span id="span-3235-352-15" class="ct-span" data-id="span-3235-352">Getting website traffic is important, but getting quality website traffic is what really counts. Otherwise, it&rsquo;s like throwing a party [&hellip;]</span></div></a><div id="div_block-3236-352-15" class="ct-div-block mt-auto c-full-width r-row-between mt-24" data-id="div_block-3236-352"><a id="link-3237-352-15" class="ct-link " href="https://aira.net/blog/how-to-get-quality-website-traffic/" target="_self" data-id="link-3237-352"><div id="text_block-3238-352-15" class="ct-text-block font-14 font-weight-700 c-link-accent c-transition" data-id="text_block-3238-352">Read More</div></a><a id="link-3239-352-15" class="ct-link" href="https://aira.net/author/andrew-king/" target="_self" data-id="link-3239-352"><div id="text_block-3240-352-15" class="ct-text-block c-text-dark c-opacity-50 font-weight-500 heading-font font-14" data-id="text_block-3240-352"><span id="span-3241-352-15" class="ct-span" data-id="span-3241-352">Andrew King</span></div></a></div></div></div></div><div id="div_block-19-352-16" class="ct-div-block" data-id="div_block-19-352"><div id="div_block-3225-352-16" class="ct-div-block c-full-width c-stretch grid-gap-24 c-columns-m-1 r-columns-300-1fr" data-id="div_block-3225-352"><a id="link-3226-352-16" class="ct-link c-left c-full-width c-stretch" href="https://aira.net/blog/what-is-data-visualisation/" target="_self" data-id="link-3226-352"><div data-bg="https://aira.net/wp-content/uploads/2019/11/What-is-data-visualisation-header@2x-1-768x513.png" id="div_block-3227-352-16" class="ct-div-block c-relative c-center r-center c-full-width flex-grow-1 rocket-lazyload" style="background-size: cover;" data-id="div_block-3227-352"></div></a><div id="div_block-3228-352-16" class="ct-div-block c-full-width left-quote-line padding-x-24 left-quote-remove-m c-left" data-id="div_block-3228-352"><a id="link-3229-352-16" class="ct-link mb-12 link-green c-transition" href="https://aira.net/blog/what-is-data-visualisation/" target="_self" data-id="link-3229-352"><div id="text_block-3230-352-16" class="ct-text-block font-18 heading-font font-weight-900 c-left" data-id="text_block-3230-352"><span id="span-3231-352-16" class="ct-span" data-id="span-3231-352">What is Data Visualisation? (other than making complex things look pretty)</span></div></a><div id="shortcode-3232-352-16" class="ct-shortcode mb-12 grey-text font-weight-700" data-id="shortcode-3232-352">Content Strategy</div><a id="link-3233-352-16" class="ct-link" href="https://aira.net/blog/what-is-data-visualisation/" target="_blank" data-id="link-3233-352"><div id="text_block-3234-352-16" class="ct-text-block c-text-dark c-left" data-id="text_block-3234-352"><span id="span-3235-352-16" class="ct-span" data-id="span-3235-352">Have you ever opened a spreadsheet filled with facts and figures and thought&hellip;&lsquo;huh&rsquo;? If so, you're certainly not alone. When [&hellip;]</span></div></a><div id="div_block-3236-352-16" class="ct-div-block mt-auto c-full-width r-row-between mt-24" data-id="div_block-3236-352"><a id="link-3237-352-16" class="ct-link " href="https://aira.net/blog/what-is-data-visualisation/" target="_self" data-id="link-3237-352"><div id="text_block-3238-352-16" class="ct-text-block font-14 font-weight-700 c-link-accent c-transition" data-id="text_block-3238-352">Read More</div></a><a id="link-3239-352-16" class="ct-link" href="https://aira.net/author/laurabrothers/" target="_self" data-id="link-3239-352"><div id="text_block-3240-352-16" class="ct-text-block c-text-dark c-opacity-50 font-weight-500 heading-font font-14" data-id="text_block-3240-352"><span id="span-3241-352-16" class="ct-span" data-id="span-3241-352">Laura Brothers</span></div></a></div></div></div></div><div id="div_block-19-352-17" class="ct-div-block" data-id="div_block-19-352"><div id="div_block-3225-352-17" class="ct-div-block c-full-width c-stretch grid-gap-24 c-columns-m-1 r-columns-300-1fr" data-id="div_block-3225-352"><a id="link-3226-352-17" class="ct-link c-left c-full-width c-stretch" href="https://aira.net/blog/seo-checklist-optimising-web-content/" target="_self" data-id="link-3226-352"><div data-bg="https://aira.net/wp-content/uploads/2021/08/SEO-checklist-768x513.png" id="div_block-3227-352-17" class="ct-div-block c-relative c-center r-center c-full-width flex-grow-1 rocket-lazyload" style="background-size: cover;" data-id="div_block-3227-352"></div></a><div id="div_block-3228-352-17" class="ct-div-block c-full-width left-quote-line padding-x-24 left-quote-remove-m c-left" data-id="div_block-3228-352"><a id="link-3229-352-17" class="ct-link mb-12 link-green c-transition" href="https://aira.net/blog/seo-checklist-optimising-web-content/" target="_self" data-id="link-3229-352"><div id="text_block-3230-352-17" class="ct-text-block font-18 heading-font font-weight-900 c-left" data-id="text_block-3230-352"><span id="span-3231-352-17" class="ct-span" data-id="span-3231-352">An Essential SEO Checklist for Optimising Web Content</span></div></a><div id="shortcode-3232-352-17" class="ct-shortcode mb-12 grey-text font-weight-700" data-id="shortcode-3232-352">SEO</div><a id="link-3233-352-17" class="ct-link" href="https://aira.net/blog/seo-checklist-optimising-web-content/" target="_blank" data-id="link-3233-352"><div id="text_block-3234-352-17" class="ct-text-block c-text-dark c-left" data-id="text_block-3234-352"><span id="span-3235-352-17" class="ct-span" data-id="span-3235-352">So you&rsquo;ve written a shiny new piece of content and you&rsquo;re ready to hit publish. The only thing is, it's [&hellip;]</span></div></a><div id="div_block-3236-352-17" class="ct-div-block mt-auto c-full-width r-row-between mt-24" data-id="div_block-3236-352"><a id="link-3237-352-17" class="ct-link " href="https://aira.net/blog/seo-checklist-optimising-web-content/" target="_self" data-id="link-3237-352"><div id="text_block-3238-352-17" class="ct-text-block font-14 font-weight-700 c-link-accent c-transition" data-id="text_block-3238-352">Read More</div></a><a id="link-3239-352-17" class="ct-link" href="https://aira.net/author/andrew-king/" target="_self" data-id="link-3239-352"><div id="text_block-3240-352-17" class="ct-text-block c-text-dark c-opacity-50 font-weight-500 heading-font font-14" data-id="text_block-3240-352"><span id="span-3241-352-17" class="ct-span" data-id="span-3241-352">Andrew King</span></div></a></div></div></div></div><div id="div_block-19-352-18" class="ct-div-block" data-id="div_block-19-352"><div id="div_block-3225-352-18" class="ct-div-block c-full-width c-stretch grid-gap-24 c-columns-m-1 r-columns-300-1fr" data-id="div_block-3225-352"><a id="link-3226-352-18" class="ct-link c-left c-full-width c-stretch" href="https://aira.net/blog/how-do-you-drive-digital-performance-during-difficult-economic-times/" target="_self" data-id="link-3226-352"><div data-bg="https://aira.net/wp-content/uploads/2024/02/Webinar-1@2x-768x512.png" id="div_block-3227-352-18" class="ct-div-block c-relative c-center r-center c-full-width flex-grow-1 rocket-lazyload" style="background-size: cover;" data-id="div_block-3227-352"></div></a><div id="div_block-3228-352-18" class="ct-div-block c-full-width left-quote-line padding-x-24 left-quote-remove-m c-left" data-id="div_block-3228-352"><a id="link-3229-352-18" class="ct-link mb-12 link-green c-transition" href="https://aira.net/blog/how-do-you-drive-digital-performance-during-difficult-economic-times/" target="_self" data-id="link-3229-352"><div id="text_block-3230-352-18" class="ct-text-block font-18 heading-font font-weight-900 c-left" data-id="text_block-3230-352"><span id="span-3231-352-18" class="ct-span" data-id="span-3231-352">How do you drive digital performance during difficult economic times?</span></div></a><div id="shortcode-3232-352-18" class="ct-shortcode mb-12 grey-text font-weight-700" data-id="shortcode-3232-352">Webinars</div><a id="link-3233-352-18" class="ct-link" href="https://aira.net/blog/how-do-you-drive-digital-performance-during-difficult-economic-times/" target="_blank" data-id="link-3233-352"><div id="text_block-3234-352-18" class="ct-text-block c-text-dark c-left" data-id="text_block-3234-352"><span id="span-3235-352-18" class="ct-span" data-id="span-3235-352">On this episode of It Depends, I was joined by Sean Walsh, Head of Marketing at Starpeak Insurance Solutions, who [&hellip;]</span></div></a><div id="div_block-3236-352-18" class="ct-div-block mt-auto c-full-width r-row-between mt-24" data-id="div_block-3236-352"><a id="link-3237-352-18" class="ct-link " href="https://aira.net/blog/how-do-you-drive-digital-performance-during-difficult-economic-times/" target="_self" data-id="link-3237-352"><div id="text_block-3238-352-18" class="ct-text-block font-14 font-weight-700 c-link-accent c-transition" data-id="text_block-3238-352">Read More</div></a><a id="link-3239-352-18" class="ct-link" href="https://aira.net/author/paddymoogan/" target="_self" data-id="link-3239-352"><div id="text_block-3240-352-18" class="ct-text-block c-text-dark c-opacity-50 font-weight-500 heading-font font-14" data-id="text_block-3240-352"><span id="span-3241-352-18" class="ct-span" data-id="span-3241-352">Paddy Moogan</span></div></a></div></div></div></div>                    
+                                            
+                                        <div class="oxy-repeater-pages-wrap">
+                        <div class="oxy-repeater-pages">
+                            <span aria-current="page" class="page-numbers current">1</span>
+<a class="page-numbers" href="https://aira.net/blog/page/2/">2</a>
+<a class="page-numbers" href="https://aira.net/blog/page/3/">3</a>
+<span class="page-numbers dots">&hellip;</span>
+<a class="page-numbers" href="https://aira.net/blog/page/11/">11</a>
+<a class="next page-numbers" href="https://aira.net/blog/page/2/">Next &raquo;</a>                        </div>
+                    </div>
+                                        
+                    </div>
+<div id="shortcode-538-352" class="ct-shortcode aira-fwp-pagination" ><div class="facetwp-facet facetwp-facet-pagination facetwp-type-pager" data-name="pagination" data-type="pager"></div></div></div></div><div id="div_block-512-352" class="ct-div-block order-2-l" ><div id="div_block-3667-352" class="ct-div-block r-sticky r-top-90" ><div id="div_block-513-352" class="ct-div-block c-full-width hide-l" ><div id="text_block-514-352" class="ct-text-block mb-30 heading-font grey-text font-20 font-weight-900" >Sort By</div><div id="shortcode-515-352" class="ct-shortcode mb-42" ><div class="facetwp-sort"></div></div><div id="code_block-2671-352" class="ct-code-block" >
+	
+	<script>
+
+(function($) {	
+
+
+	document.addEventListener("facetwp-loaded", function() {
+
+
+
+		if (FWP.loaded) {
+
+			var header_offset = jQuery("#_header-2-8").height();
+			if(jQuery("#wpadminbar").length > 0)
+				header_offset = header_offset + jQuery("#wpadminbar").height();
+			//console.log(header_offset);
+			var el = $("#latest_posts_container");
+			
+			if($("#latest_offerings").length)
+			el = $("#latest_offerings");
+			else if($(".latest-loop-title").length)
+			el = $(".latest-loop-title");
+			
+			$("html, body").animate({
+				scrollTop: el.offset().top - header_offset
+			}, 500);
+		}
+	});
+
+
+
+})(jQuery);
+</script>
+	
+	</div><div id="text_block-516-352" class="ct-text-block mb-30 heading-font grey-text font-20 font-weight-900" >Topics</div><div id="shortcode-517-352" class="ct-shortcode fwp-categories-facet mb-90" ><div class="facetwp-facet facetwp-facet-categories facetwp-type-checkboxes" data-name="categories" data-type="checkboxes"></div></div></div><div id="div_block-518-352" class="ct-div-block c-full-width c-center" ><img  id="image-519-352" alt="" src="https://aira.net/wp-content/uploads/2021/06/bubble-with-book-icon.svg" class="ct-image z-index-1 r-mb-18"/><div id="div_block-520-352" class="ct-div-block c-center" ><h3 id="headline-521-352" class="ct-headline font-weight-900 font-28 text-blue r-mb-18">Download our credentials deck.</h3><div id="div_block-522-352" class="ct-div-block r-btn-arrow-tail" ><a id="link_button-523-352" class="ct-link-button r-btn-with-arrow c-btn-main c-transition" href="https://info.aira.net/credentials-presentation-aira" target="_blank"  >Pop it in my inbox.</a></div></div></div></div></div></div></div></section></main><section id="section-1-144" class=" ct-section bg-green c-relative" ><div  class="ct-section-inner-wrap"><div id="div_block-2-144" class="ct-div-block c-full-width c-columns-gap-xxl c-heading-light c-columns-2-1 c-center c-columns-m-1" ><h2 id="headline-4-144" class="ct-headline c-left c-h2">Getting started is as easy as having a conversation.</h2><div id="div_block-5-144" class="ct-div-block c-right r-left-m" ><div id="div_block-7-144" class="ct-div-block r-btn-arrow-tail" ><a id="link_button-6-144" class="ct-link-button c-btn-main c-transition z-index-1 r-btn-with-arrow" href="https://aira.net/contact/"   >Talk to our team.</a></div></div></div></div></section><footer id="section-1-9" class=" ct-section c-bg-dark-alt font-14 c-heading-light" ><div class="ct-section-inner-wrap"><div id="div_block-2-9" class="ct-div-block c-full-width c-columns-3 c-columns-m-2" ><div id="div_block-5-9" class="ct-div-block" ><h3 id="headline-6-9" class="ct-headline c-h3 heading-green footer-col-heading c-margin-bottom-m">Services</h3><div id="div_block-21-9" class="ct-div-block c-full-width" ><nav id="_nav_menu-22-9" class="oxy-nav-menu footer-menu oxy-nav-menu-dropdowns oxy-nav-menu-dropdown-arrow oxy-nav-menu-vertical" ><div class='oxy-menu-toggle'><div class='oxy-nav-menu-hamburger-wrap'><div class='oxy-nav-menu-hamburger'><div class='oxy-nav-menu-hamburger-line'></div><div class='oxy-nav-menu-hamburger-line'></div><div class='oxy-nav-menu-hamburger-line'></div></div></div></div><div class="menu-footer-services-menu-container"><ul id="menu-footer-services-menu" class="oxy-nav-menu-list"><li id="menu-item-1022" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1022"><a href="https://aira.net/seo/">SEO</a></li>
+<li id="menu-item-1021" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1021"><a href="https://aira.net/paid-media/">Paid Media Agency</a></li>
+<li id="menu-item-6550" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6550"><a href="https://aira.net/crm-and-analytics/">CRM &amp; Analytics</a></li>
+<li id="menu-item-1020" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1020"><a href="https://aira.net/inbound/">Inbound Marketing Agency</a></li>
+<li id="menu-item-5302" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5302"><a href="https://aira.net/account-based-marketing/">Account-based Marketing</a></li>
+<li id="menu-item-6553" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6553"><a href="https://aira.net/inbound/hubspot-partner-agency/">HubSpot Partner Agency</a></li>
+</ul></div></nav></div></div><div id="div_block-23-9" class="ct-div-block" ><h3 id="headline-24-9" class="ct-headline c-h3 heading-green footer-col-heading c-margin-bottom-m">Who are Aira?</h3><div id="div_block-25-9" class="ct-div-block c-full-width" ><nav id="_nav_menu-26-9" class="oxy-nav-menu footer-menu oxy-nav-menu-dropdowns oxy-nav-menu-dropdown-arrow oxy-nav-menu-vertical" ><div class='oxy-menu-toggle'><div class='oxy-nav-menu-hamburger-wrap'><div class='oxy-nav-menu-hamburger'><div class='oxy-nav-menu-hamburger-line'></div><div class='oxy-nav-menu-hamburger-line'></div><div class='oxy-nav-menu-hamburger-line'></div></div></div></div><div class="menu-footer-who-are-aira-container"><ul id="menu-footer-who-are-aira" class="oxy-nav-menu-list"><li id="menu-item-1024" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1024"><a href="https://aira.net/about/">About</a></li>
+<li id="menu-item-1025" class="menu-item menu-item-type-post_type_archive menu-item-object-case_studies menu-item-1025"><a href="https://aira.net/case-studies/">Case Studies</a></li>
+<li id="menu-item-1023" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-350 current_page_item menu-item-1023"><a href="https://aira.net/blog/" aria-current="page">Blog</a></li>
+<li id="menu-item-6306" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6306"><a href="https://careers.aira.net/">Careers</a></li>
+<li id="menu-item-1027" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1027"><a href="https://aira.net/content-hub/">Content Hub</a></li>
+<li id="menu-item-1028" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1028"><a href="https://aira.net/contact/">Contact</a></li>
+</ul></div></nav></div></div><div id="div_block-27-9" class="ct-div-block" ><h3 id="headline-28-9" class="ct-headline c-h3 heading-green footer-col-heading c-margin-bottom-m">Resources</h3><div id="div_block-29-9" class="ct-div-block c-full-width" ><nav id="_nav_menu-30-9" class="oxy-nav-menu footer-menu oxy-nav-menu-dropdowns oxy-nav-menu-dropdown-arrow oxy-nav-menu-vertical" ><div class='oxy-menu-toggle'><div class='oxy-nav-menu-hamburger-wrap'><div class='oxy-nav-menu-hamburger'><div class='oxy-nav-menu-hamburger-line'></div><div class='oxy-nav-menu-hamburger-line'></div><div class='oxy-nav-menu-hamburger-line'></div></div></div></div><div class="menu-footer-resources-container"><ul id="menu-footer-resources" class="oxy-nav-menu-list"><li id="menu-item-6612" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6612"><a href="https://aira.net/state-of-link-building/">State of Link Building</a></li>
+<li id="menu-item-6613" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6613"><a href="https://aira.net/state-of-technical-seo/">State of Technical SEO</a></li>
+<li id="menu-item-6614" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-6614"><a href="https://aira.net/link-building-book/">Link Building Book</a></li>
+<li id="menu-item-4650" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4650"><a href="https://aira.net/mkgo/">MKGO</a></li>
+<li id="menu-item-3323" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-privacy-policy menu-item-3323"><a rel="privacy-policy" href="https://aira.net/privacy-policy/">Privacy Policy</a></li>
+<li id="menu-item-3324" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3324"><a href="https://aira.net/cookie-policy/">Cookie policy</a></li>
+</ul></div></nav></div></div></div><div id="div_block-3-9" class="ct-div-block c-full-width footer-divider" ></div><div id="div_block-4-9" class="ct-div-block c-full-width c-columns-3 c-columns-l-2 c-columns-m-1" ><div id="div_block-14-9" class="ct-div-block c-columns-2 c-heading-light c-columns-m-1 mb-12 c-columns-gap-m" ><div id="text_block-12-9" class="ct-text-block " ><span id="span-34-9" class="ct-span" >Aira Digital, Studio J1 Witan Studios, 277 Witan Gate, Milton Keynes, MK9 1EJ</span></div><div id="div_block-15-9" class="ct-div-block" ><a id="link-40-9" class="ct-link c-link-light c-transition" href="tel:01908%20669526" target="_self"  ><div id="text_block-16-9" class="ct-text-block" ><span id="span-41-9" class="ct-span" >01908 669526</span></div></a><a id="link-39-9" class="ct-link c-link-light c-transition" href="mailto:info@aira.net" target="_self"  ><div id="text_block-17-9" class="ct-text-block" ><span id="span-37-9" class="ct-span" >info@aira.net</span></div></a></div></div><div id="div_block-18-9" class="ct-div-block mb-12" ><a id="link-46-9" class="ct-link r-row-center r-mb-6 c-link-light c-transition" href="https://twitter.com/airadigital" target="_blank"  ><div id="fancy_icon-47-9" class="ct-fancy-icon mr-6 footer-social-icon" ><svg id="svg-fancy_icon-47-9"><use xlink:href="#FontAwesomeicon-twitter"></use></svg></div><div id="text_block-48-9" class="ct-text-block heading-font font-weight-500" >Twitter</div></a><a id="link-42-9" class="ct-link r-row-center c-link-light c-transition" href="https://www.linkedin.com/company/aira-digital" target="_blank"  ><div id="fancy_icon-43-9" class="ct-fancy-icon mr-6 footer-social-icon" ><svg id="svg-fancy_icon-43-9"><use xlink:href="#FontAwesomeicon-linkedin"></use></svg></div><div id="text_block-44-9" class="ct-text-block heading-font font-weight-500" >LinkedIn</div></a></div><div id="div_block-31-9" class="ct-div-block c-right" ><a id="link-33-9" class="ct-link" href="https://aira.net/"   ><img  id="image-32-9" alt="" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" class="ct-image footer-logo" data-lazy-src="https://aira.net/wp-content/uploads/2021/06/Aira-Logo-White.svg"/><noscript><img  id="image-32-9" alt="" src="https://aira.net/wp-content/uploads/2021/06/Aira-Logo-White.svg" class="ct-image footer-logo"/></noscript></a></div></div></div></footer>	<!-- WP_FOOTER -->
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/intentionally-blank/*","/wp-content/themes/oxygen-is-not-a-theme/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<style>.ct-FontAwesomeicon-close{width:0.78571428571429em}</style>
+<style>.ct-FontAwesomeicon-twitter{width:0.92857142857143em}</style>
+<style>.ct-FontAwesomeicon-linkedin{width:0.85714285714286em}</style>
+<style>.ct-FontAwesomeicon-angle-down{width:0.64285714285714em}</style>
+<style>.ct-FontAwesomeicon-ellipsis-v{width:0.21428571428571em}</style>
+<?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" style="position: absolute; width: 0; height: 0; overflow: hidden;" version="1.1"><defs><symbol id="FontAwesomeicon-close" viewBox="0 0 22 28"><title>close</title><path d="M20.281 20.656c0 0.391-0.156 0.781-0.438 1.062l-2.125 2.125c-0.281 0.281-0.672 0.438-1.062 0.438s-0.781-0.156-1.062-0.438l-4.594-4.594-4.594 4.594c-0.281 0.281-0.672 0.438-1.062 0.438s-0.781-0.156-1.062-0.438l-2.125-2.125c-0.281-0.281-0.438-0.672-0.438-1.062s0.156-0.781 0.438-1.062l4.594-4.594-4.594-4.594c-0.281-0.281-0.438-0.672-0.438-1.062s0.156-0.781 0.438-1.062l2.125-2.125c0.281-0.281 0.672-0.438 1.062-0.438s0.781 0.156 1.062 0.438l4.594 4.594 4.594-4.594c0.281-0.281 0.672-0.438 1.062-0.438s0.781 0.156 1.062 0.438l2.125 2.125c0.281 0.281 0.438 0.672 0.438 1.062s-0.156 0.781-0.438 1.062l-4.594 4.594 4.594 4.594c0.281 0.281 0.438 0.672 0.438 1.062z"/></symbol><symbol id="FontAwesomeicon-twitter" viewBox="0 0 26 28"><title>twitter</title><path d="M25.312 6.375c-0.688 1-1.547 1.891-2.531 2.609 0.016 0.219 0.016 0.438 0.016 0.656 0 6.672-5.078 14.359-14.359 14.359-2.859 0-5.516-0.828-7.75-2.266 0.406 0.047 0.797 0.063 1.219 0.063 2.359 0 4.531-0.797 6.266-2.156-2.219-0.047-4.078-1.5-4.719-3.5 0.313 0.047 0.625 0.078 0.953 0.078 0.453 0 0.906-0.063 1.328-0.172-2.312-0.469-4.047-2.5-4.047-4.953v-0.063c0.672 0.375 1.453 0.609 2.281 0.641-1.359-0.906-2.25-2.453-2.25-4.203 0-0.938 0.25-1.797 0.688-2.547 2.484 3.062 6.219 5.063 10.406 5.281-0.078-0.375-0.125-0.766-0.125-1.156 0-2.781 2.25-5.047 5.047-5.047 1.453 0 2.766 0.609 3.687 1.594 1.141-0.219 2.234-0.641 3.203-1.219-0.375 1.172-1.172 2.156-2.219 2.781 1.016-0.109 2-0.391 2.906-0.781z"/></symbol><symbol id="FontAwesomeicon-linkedin" viewBox="0 0 24 28"><title>linkedin</title><path d="M5.453 9.766v15.484h-5.156v-15.484h5.156zM5.781 4.984c0.016 1.484-1.109 2.672-2.906 2.672v0h-0.031c-1.734 0-2.844-1.188-2.844-2.672 0-1.516 1.156-2.672 2.906-2.672 1.766 0 2.859 1.156 2.875 2.672zM24 16.375v8.875h-5.141v-8.281c0-2.078-0.75-3.5-2.609-3.5-1.422 0-2.266 0.953-2.641 1.875-0.125 0.344-0.172 0.797-0.172 1.266v8.641h-5.141c0.063-14.031 0-15.484 0-15.484h5.141v2.25h-0.031c0.672-1.062 1.891-2.609 4.672-2.609 3.391 0 5.922 2.219 5.922 6.969z"/></symbol><symbol id="FontAwesomeicon-angle-down" viewBox="0 0 18 28"><title>angle-down</title><path d="M16.797 11.5c0 0.125-0.063 0.266-0.156 0.359l-7.281 7.281c-0.094 0.094-0.234 0.156-0.359 0.156s-0.266-0.063-0.359-0.156l-7.281-7.281c-0.094-0.094-0.156-0.234-0.156-0.359s0.063-0.266 0.156-0.359l0.781-0.781c0.094-0.094 0.219-0.156 0.359-0.156 0.125 0 0.266 0.063 0.359 0.156l6.141 6.141 6.141-6.141c0.094-0.094 0.234-0.156 0.359-0.156s0.266 0.063 0.359 0.156l0.781 0.781c0.094 0.094 0.156 0.234 0.156 0.359z"/></symbol><symbol id="FontAwesomeicon-ellipsis-v" viewBox="0 0 6 28"><title>ellipsis-v</title><path d="M6 19.5v3c0 0.828-0.672 1.5-1.5 1.5h-3c-0.828 0-1.5-0.672-1.5-1.5v-3c0-0.828 0.672-1.5 1.5-1.5h3c0.828 0 1.5 0.672 1.5 1.5zM6 11.5v3c0 0.828-0.672 1.5-1.5 1.5h-3c-0.828 0-1.5-0.672-1.5-1.5v-3c0-0.828 0.672-1.5 1.5-1.5h3c0.828 0 1.5 0.672 1.5 1.5zM6 3.5v3c0 0.828-0.672 1.5-1.5 1.5h-3c-0.828 0-1.5-0.672-1.5-1.5v-3c0-0.828 0.672-1.5 1.5-1.5h3c0.828 0 1.5 0.672 1.5 1.5z"/></symbol></defs></svg><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="position: absolute; width: 0; height: 0; overflow: hidden;" version="1.1"><defs><symbol id="Lineariconsicon-cross" viewBox="0 0 20 20"><title>cross</title><path class="path1" d="M10.707 10.5l5.646-5.646c0.195-0.195 0.195-0.512 0-0.707s-0.512-0.195-0.707 0l-5.646 5.646-5.646-5.646c-0.195-0.195-0.512-0.195-0.707 0s-0.195 0.512 0 0.707l5.646 5.646-5.646 5.646c-0.195 0.195-0.195 0.512 0 0.707 0.098 0.098 0.226 0.146 0.354 0.146s0.256-0.049 0.354-0.146l5.646-5.646 5.646 5.646c0.098 0.098 0.226 0.146 0.354 0.146s0.256-0.049 0.354-0.146c0.195-0.195 0.195-0.512 0-0.707l-5.646-5.646z"/></symbol><symbol id="Lineariconsicon-chevron-down" viewBox="0 0 20 20"><title>chevron-down</title><path class="path1" d="M0 6c0-0.128 0.049-0.256 0.146-0.354 0.195-0.195 0.512-0.195 0.707 0l8.646 8.646 8.646-8.646c0.195-0.195 0.512-0.195 0.707 0s0.195 0.512 0 0.707l-9 9c-0.195 0.195-0.512 0.195-0.707 0l-9-9c-0.098-0.098-0.146-0.226-0.146-0.354z"/></symbol></defs></svg><script type="rocketlazyloadscript">
+jQuery(document).ready(function(){
+	
+	jQuery(".oxy-pro-menu-dropdown-icon-click-area").click(function(ev){
+		    ev.stopPropagation();
+		ev.preventDefault();
+
+		jQuery(this).parent().next("ul.sub-menu").toggleClass("active");
+	});
+	
+		
+	jQuery(".oxy-pro-menu-dropdown-icon-click-area").on("mouseover", function(event){
+		
+	event.stopPropagation();
+	});
+	
+	jQuery(".oxy-pro-menu-dropdown-icon-click-area").on("mouseout", function(event){
+		
+	event.stopPropagation();
+	});
+	
+	jQuery(".oxy-pro-menu .menu-item").off();
+	
+	function stopEvent(ev) {
+    ev.stopPropagation();
+}
+var links = document.getElementsByTagName('a');
+for (var i = 0; i < links.length; i++) {
+    links[i].addEventListener("onmousedown, click", stopEvent, false);
+	//console.log("a");
+}
+	
+});
+</script>
+		
+		<style>
+		.oxy-pro-menu .header-mm__trigger .sub-menu{
+		display:none !important;
+	}
+		</style>
+		<script>
+
+jQuery(document).ready(function ($) {
+  $('.oxy-pro-menu .header-mm__trigger').on('click', function (e) {
+    e.preventDefault();              // prevent default link behavior
+//     e.stopImmediatePropagation();    // block Scroll to ID and similar plugins
+//     console.log('jQuery trigger clicked');
+    $('.header-mm').addClass('active');
+  });
+			
+			
+	
+});
+	
+	
+	
+	
+	
+	
+jQuery(document).ready(function ($) {
+  var debug = false;
+  var $trigger = $('.oxy-pro-menu .header-mm__trigger');
+  var $menu = $('.header-mm');
+  var minRightMargin = 30;
+  var customOffset = 15;
+
+  function adjustMenuPosition() {
+    var triggerLeft = $trigger.offset().left;
+    var menuWidth = $menu.outerWidth();
+    var screenWidth = $(window).width();
+    var headerHeight = $('header').outerHeight();
+    var topPosition = headerHeight - customOffset;
+
+    if ($('#wpadminbar').length) {
+      topPosition += $('#wpadminbar').outerHeight();
+      if (debug) {
+        console.log("WP admin bar detected, height:", $('#wpadminbar').outerHeight());
+      }
+    }
+
+    $menu.css('top', topPosition + 'px');
+
+    if (debug) {
+      console.log("=== Megamenu Position Debug ===");
+      console.log("Trigger Left:", triggerLeft);
+      console.log("Menu Width:", menuWidth);
+      console.log("Screen Width:", screenWidth);
+      console.log("Header Height:", headerHeight);
+      console.log("Applied Top Position:", topPosition);
+      console.log("Calculation: triggerLeft + menuWidth + minRightMargin =", (triggerLeft + menuWidth + minRightMargin));
+    }
+
+    if (triggerLeft + menuWidth + minRightMargin <= screenWidth) {
+      $menu.css('left', triggerLeft + 'px');
+      if (debug) {
+        console.log("Placing menu at left:", triggerLeft);
+      }
+    } else {
+      var adjustedLeft = screenWidth - menuWidth - minRightMargin;
+      $menu.css('left', adjustedLeft + 'px');
+      if (debug) {
+        console.log("Adjusting menu to left:", adjustedLeft);
+      }
+    }
+  }
+
+  adjustMenuPosition();
+  $(window).resize(adjustMenuPosition);
+	
+	
+	
+	setTimeout(() => {
+  		const icons = document.querySelectorAll('.header-mm .menu-item:nth-child(2) > a .oxy-slide-menu_dropdown-icon');
+
+  icons.forEach(function (icon) {
+    const event = new MouseEvent('click', {
+      bubbles: true,
+      cancelable: true,
+      view: window
+    });
+    icon.dispatchEvent(event);
+  });
+}, 50);
+			
+	
+	
+});
+
+
+
+
+	
+// window.addEventListener('load', function () {
+  
+// });
+</script>
+				<script type="text/javascript">   
+				
+			jQuery(document).ready(oxygen_init_slide_menu);
+			function oxygen_init_slide_menu($) {
+				
+				// check if supports touch, otherwise it's click:
+				let touchEvent = 'ontouchstart' in window ? 'click' : 'click';  
+				  
+					$('.oxy-slide-menu').each(function(){
+						
+							let slide_menu = $(this);
+							let slide_start = slide_menu.children( '.oxy-slide-menu_inner' ).data( 'start' );
+							let slide_duration = slide_menu.children( '.oxy-slide-menu_inner' ).data( 'duration' );
+							let slideClickArea = '.menu-item-has-children > a > .oxy-slide-menu_dropdown-icon-click-area';
+							let dropdownIcon = slide_menu.children( '.oxy-slide-menu_inner' ).data( 'icon' );
+						
+						
+							slide_menu.find('.menu-item-has-children > a').append('<button aria-expanded=\"false\" aria-pressed=\"false\" class=\"oxy-slide-menu_dropdown-icon-click-area\"><svg class=\"oxy-slide-menu_dropdown-icon\"><use xlink:href=\"#'+ dropdownIcon +'\"></use></svg><span class=\"screen-reader-text\">Submenu</span></button>');
+						 
+						// If being hidden as starting position, for use as mobile menu
+							if ( slide_start == 'hidden' ) {
+
+								let slide_trigger_selector = $( slide_menu.children( '.oxy-slide-menu_inner' ).data( 'trigger-selector' ) );
+
+								slide_trigger_selector.on( touchEvent, function(e) {      
+								slide_menu.slideToggle(slide_duration);
+								} );
+
+							if (true == slide_menu.children( '.oxy-slide-menu_inner' ).data( 'collapse' ) ) {
+								slide_menu.find(".menu-item a[href^='#']:not([href='#'])").on('click', function(e) {
+									slide_trigger_selector.click()
+								})
+							}
+
+							}
+						
+							if ('enable' === slide_menu.children( '.oxy-slide-menu_inner' ).data( 'currentopen' )) {
+							  
+								let currentAncestorButton = slide_menu.find('.current-menu-ancestor').children('a').children('.oxy-slide-menu_dropdown-icon-click-area');
+							  
+								currentAncestorButton.attr('aria-expanded', 'true');
+								currentAncestorButton.attr('aria-pressed', 'true');
+								currentAncestorButton.addClass('oxy-slide-menu_open');
+								currentAncestorButton.closest('.current-menu-ancestor').children('.sub-menu').slideDown(0);
+							}
+
+						  
+						
+					});
+
+				// Sub menu icon being clicked
+				$('.oxy-slide-menu, .oxygen-builder-body').on( touchEvent, '.menu-item-has-children > a > .oxy-slide-menu_dropdown-icon-click-area',  function(e) {  
+						e.stopPropagation();
+						e.preventDefault();
+							oxy_slide_menu_toggle(this);
+						}
+
+					);
+				
+
+					function oxy_slide_menu_toggle(trigger) {
+									
+							var durationData = $(trigger).closest('.oxy-slide-menu_inner').data( 'duration' );
+							var othermenus = $(trigger).closest( '.menu-item-has-children' ).siblings('.menu-item-has-children');
+											othermenus.find( '.sub-menu' ).slideUp( durationData );
+											othermenus.find( '.oxy-slide-menu_open' ).removeClass( 'oxy-slide-menu_open' );
+											othermenus.find( '.oxy-slide-menu_open' ).attr('aria-expanded', function (i, attr) {
+													return attr == 'true' ? 'false' : 'true'
+												});
+											othermenus.find( '.oxy-slide-menu_open' ).attr('aria-pressed', function (i, attr) {
+												return attr == 'true' ? 'false' : 'true'
+											});
+
+							$(trigger).closest('.menu-item-has-children').children('.sub-menu').slideToggle( durationData );
+
+							$(trigger).attr('aria-expanded', function (i, attr) {
+								return attr == 'true' ? 'false' : 'true'
+							});
+
+							$(trigger).attr('aria-pressed', function (i, attr) {
+								return attr == 'true' ? 'false' : 'true'
+							});
+
+							$(trigger).toggleClass('oxy-slide-menu_open');
+
+						}        
+						
+				
+					let selector = '.oxy-slide-menu .menu-item a[href*="#"]';
+					$(selector).on('click', function(event){
+						
+						if ($(event.target).closest('.oxy-slide-menu_dropdown-icon-click-area').length > 0) {
+							// toggle icon clicked, no need to trigger it 
+							return;
+						}
+						else if ($(event.target).attr("href") === "#" && $(this).parent().hasClass('menu-item-has-children')) {
+							// prevent browser folllowing link
+							event.preventDefault();
+							// empty href don't lead anywhere, use it as toggle icon click area
+							var hasklinkIcon = $(this).find('.oxy-slide-menu_dropdown-icon-click-area');
+							oxy_slide_menu_toggle(hasklinkIcon);
+							
+						}
+						});
+
+			};
+			
+		</script>
+
+		
+        <script type="text/javascript">
+
+            function oxygen_init_pro_menu() {
+                jQuery('.oxy-pro-menu-container').each(function(){
+                    
+                    // dropdowns
+                    var menu = jQuery(this),
+                        animation = menu.data('oxy-pro-menu-dropdown-animation'),
+                        animationDuration = menu.data('oxy-pro-menu-dropdown-animation-duration');
+                    
+                    jQuery('.sub-menu', menu).attr('data-aos',animation);
+                    jQuery('.sub-menu', menu).attr('data-aos-duration',animationDuration*1000);
+
+                    oxygen_offcanvas_menu_init(menu);
+                    jQuery(window).resize(function(){
+                        oxygen_offcanvas_menu_init(menu);
+                    });
+
+                    // let certain CSS rules know menu being initialized
+                    // "10" timeout is extra just in case, "0" would be enough
+                    setTimeout(function() {menu.addClass('oxy-pro-menu-init');}, 10);
+                });
+            }
+
+            jQuery(document).ready(oxygen_init_pro_menu);
+            document.addEventListener('oxygen-ajax-element-loaded', oxygen_init_pro_menu, false);
+            
+            let proMenuMouseDown = false;
+
+            jQuery(".oxygen-body")
+            .on("mousedown", '.oxy-pro-menu-show-dropdown:not(.oxy-pro-menu-open-container) .menu-item-has-children', function(e) {
+                proMenuMouseDown = true;
+            })
+
+            .on("mouseup", '.oxy-pro-menu-show-dropdown:not(.oxy-pro-menu-open-container) .menu-item-has-children', function(e) {
+                proMenuMouseDown = false;
+            })
+
+            .on('mouseenter focusin', '.oxy-pro-menu-show-dropdown:not(.oxy-pro-menu-open-container) .menu-item-has-children', function(e) {
+                if( proMenuMouseDown ) return;
+                
+                var subMenu = jQuery(this).children('.sub-menu');
+                subMenu.addClass('aos-animate oxy-pro-menu-dropdown-animating').removeClass('sub-menu-left');
+
+                var duration = jQuery(this).parents('.oxy-pro-menu-container').data('oxy-pro-menu-dropdown-animation-duration');
+
+                setTimeout(function() {subMenu.removeClass('oxy-pro-menu-dropdown-animating')}, duration*1000);
+
+                var offset = subMenu.offset(),
+                    width = subMenu.width(),
+                    docWidth = jQuery(window).width();
+
+                    if (offset.left+width > docWidth) {
+                        subMenu.addClass('sub-menu-left');
+                    }
+            })
+            
+            .on('mouseleave focusout', '.oxy-pro-menu-show-dropdown .menu-item-has-children', function( e ) {
+                if( jQuery(this).is(':hover') ) return;
+
+                jQuery(this).children('.sub-menu').removeClass('aos-animate');
+
+                var subMenu = jQuery(this).children('.sub-menu');
+                //subMenu.addClass('oxy-pro-menu-dropdown-animating-out');
+
+                var duration = jQuery(this).parents('.oxy-pro-menu-container').data('oxy-pro-menu-dropdown-animation-duration');
+                setTimeout(function() {subMenu.removeClass('oxy-pro-menu-dropdown-animating-out')}, duration*1000);
+            })
+
+            // open icon click
+            .on('click', '.oxy-pro-menu-mobile-open-icon', function() {    
+                var menu = jQuery(this).parents('.oxy-pro-menu');
+                // off canvas
+                if (jQuery(this).hasClass('oxy-pro-menu-off-canvas-trigger')) {
+                    oxygen_offcanvas_menu_run(menu);
+                }
+                // regular
+                else {
+                    menu.addClass('oxy-pro-menu-open');
+                    jQuery(this).siblings('.oxy-pro-menu-container').addClass('oxy-pro-menu-open-container');
+                    jQuery('body').addClass('oxy-nav-menu-prevent-overflow');
+                    jQuery('html').addClass('oxy-nav-menu-prevent-overflow');
+                    
+                    oxygen_pro_menu_set_static_width(menu);
+                }
+                // remove animation and collapse
+                jQuery('.sub-menu', menu).attr('data-aos','');
+                jQuery('.oxy-pro-menu-dropdown-toggle .sub-menu', menu).slideUp(0);
+            });
+
+            function oxygen_pro_menu_set_static_width(menu) {
+                var menuItemWidth = jQuery(".oxy-pro-menu-list > .menu-item", menu).width();
+                jQuery(".oxy-pro-menu-open-container > div:first-child, .oxy-pro-menu-off-canvas-container > div:first-child", menu).width(menuItemWidth);
+            }
+
+            function oxygen_pro_menu_unset_static_width(menu) {
+                jQuery(".oxy-pro-menu-container > div:first-child", menu).width("");
+            }
+
+            // close icon click
+            jQuery('body').on('click', '.oxy-pro-menu-mobile-close-icon', function(e) {
+                
+                var menu = jQuery(this).parents('.oxy-pro-menu');
+
+                menu.removeClass('oxy-pro-menu-open');
+                jQuery(this).parents('.oxy-pro-menu-container').removeClass('oxy-pro-menu-open-container');
+                jQuery('.oxy-nav-menu-prevent-overflow').removeClass('oxy-nav-menu-prevent-overflow');
+
+                if (jQuery(this).parent('.oxy-pro-menu-container').hasClass('oxy-pro-menu-off-canvas-container')) {
+                    oxygen_offcanvas_menu_run(menu);
+                }
+
+                oxygen_pro_menu_unset_static_width(menu);
+            });
+
+            // dropdown toggle icon click
+            jQuery('body').on(
+                'touchstart click', 
+                '.oxy-pro-menu-dropdown-links-toggle.oxy-pro-menu-off-canvas-container .menu-item-has-children > a > .oxy-pro-menu-dropdown-icon-click-area,'+
+                '.oxy-pro-menu-dropdown-links-toggle.oxy-pro-menu-open-container .menu-item-has-children > a > .oxy-pro-menu-dropdown-icon-click-area', 
+                function(e) {
+                    e.preventDefault();
+
+                    // fix for iOS false triggering submenu clicks
+                    jQuery('.sub-menu').css('pointer-events', 'none');
+                    setTimeout( function() {
+                        jQuery('.sub-menu').css('pointer-events', 'initial');
+                    }, 500);
+
+                    // workaround to stop click event from triggering after touchstart
+                    if (window.oxygenProMenuIconTouched === true) {
+                        window.oxygenProMenuIconTouched = false;
+                        return;
+                    }
+                    if (e.type==='touchstart') {
+                        window.oxygenProMenuIconTouched = true;
+                    }
+                    oxygen_pro_menu_toggle_dropdown(this);
+                }
+            );
+
+            function oxygen_pro_menu_toggle_dropdown(trigger) {
+
+                var duration = jQuery(trigger).parents('.oxy-pro-menu-container').data('oxy-pro-menu-dropdown-animation-duration');
+
+                jQuery(trigger).closest('.menu-item-has-children').children('.sub-menu').slideToggle({
+                    start: function () {
+                        jQuery(this).css({
+                            display: "flex"
+                        })
+                    },
+                    duration: duration*1000
+                });
+            }
+                    
+            // fullscreen menu link click
+            var selector = '.oxy-pro-menu-open .menu-item a';
+            jQuery('body').on('click', selector, function(event){
+                
+                if (jQuery(event.target).closest('.oxy-pro-menu-dropdown-icon-click-area').length > 0) {
+                    // toggle icon clicked, no need to hide the menu
+                    return;
+                }
+                else if ((jQuery(this).attr("href") === "#" || jQuery(this).closest(".oxy-pro-menu-container").data("entire-parent-toggles-dropdown")) && 
+                         jQuery(this).parent().hasClass('menu-item-has-children')) {
+                    // empty href don't lead anywhere, treat it as toggle trigger
+                    oxygen_pro_menu_toggle_dropdown(event.target);
+                    // keep anchor links behavior as is, and prevent regular links from page reload
+                    if (jQuery(this).attr("href").indexOf("#")!==0) {
+                        return false;
+                    }
+                }
+
+                // hide the menu and follow the anchor
+                if (jQuery(this).attr("href").indexOf("#")===0) {
+                    jQuery('.oxy-pro-menu-open').removeClass('oxy-pro-menu-open');
+                    jQuery('.oxy-pro-menu-open-container').removeClass('oxy-pro-menu-open-container');
+                    jQuery('.oxy-nav-menu-prevent-overflow').removeClass('oxy-nav-menu-prevent-overflow');
+                }
+
+            });
+
+            // off-canvas menu link click
+            var selector = '.oxy-pro-menu-off-canvas .menu-item a';
+            jQuery('body').on('click', selector, function(event){
+                if (jQuery(event.target).closest('.oxy-pro-menu-dropdown-icon-click-area').length > 0) {
+                    // toggle icon clicked, no need to trigger it 
+                    return;
+                }
+                else if ((jQuery(this).attr("href") === "#" || jQuery(this).closest(".oxy-pro-menu-container").data("entire-parent-toggles-dropdown")) && 
+                    jQuery(this).parent().hasClass('menu-item-has-children')) {
+                    // empty href don't lead anywhere, treat it as toggle trigger
+                    oxygen_pro_menu_toggle_dropdown(event.target);
+                    // keep anchor links behavior as is, and prevent regular links from page reload
+                    if (jQuery(this).attr("href").indexOf("#")!==0) {
+                        return false;
+                    }
+                }
+            });
+
+            // off canvas
+            function oxygen_offcanvas_menu_init(menu) {
+
+                // only init off-canvas animation if trigger icon is visible i.e. mobile menu in action
+                var offCanvasActive = jQuery(menu).siblings('.oxy-pro-menu-off-canvas-trigger').css('display');
+                if (offCanvasActive!=='none') {
+                    var animation = menu.data('oxy-pro-menu-off-canvas-animation');
+                    setTimeout(function() {menu.attr('data-aos', animation);}, 10);
+                }
+                else {
+                    // remove AOS
+                    menu.attr('data-aos', '');
+                };
+            }
+            
+            function oxygen_offcanvas_menu_run(menu) {
+
+                var container = menu.find(".oxy-pro-menu-container");
+                
+                if (!container.attr('data-aos')) {
+                    // initialize animation
+                    setTimeout(function() {oxygen_offcanvas_menu_toggle(menu, container)}, 0);
+                }
+                else {
+                    oxygen_offcanvas_menu_toggle(menu, container);
+                }
+            }
+
+            var oxygen_offcanvas_menu_toggle_in_progress = false;
+
+            function oxygen_offcanvas_menu_toggle(menu, container) {
+
+                if (oxygen_offcanvas_menu_toggle_in_progress) {
+                    return;
+                }
+
+                container.toggleClass('aos-animate');
+
+                if (container.hasClass('oxy-pro-menu-off-canvas-container')) {
+                    
+                    oxygen_offcanvas_menu_toggle_in_progress = true;
+                    
+                    var animation = container.data('oxy-pro-menu-off-canvas-animation'),
+                        timeout = container.data('aos-duration');
+
+                    if (!animation){
+                        timeout = 0;
+                    }
+
+                    setTimeout(function() {
+                        container.removeClass('oxy-pro-menu-off-canvas-container')
+                        menu.removeClass('oxy-pro-menu-off-canvas');
+                        oxygen_offcanvas_menu_toggle_in_progress = false;
+                    }, timeout);
+                }
+                else {
+                    container.addClass('oxy-pro-menu-off-canvas-container');
+                    menu.addClass('oxy-pro-menu-off-canvas');
+                    oxygen_pro_menu_set_static_width(menu);
+                }
+            }
+        </script>
+
+    
+		<script type="rocketlazyloadscript" data-rocket-type="text/javascript">
+			jQuery(document).ready(function() {
+				jQuery('body').on('click', '.oxy-menu-toggle', function() {
+					jQuery(this).parent('.oxy-nav-menu').toggleClass('oxy-nav-menu-open');
+					jQuery('body').toggleClass('oxy-nav-menu-prevent-overflow');
+					jQuery('html').toggleClass('oxy-nav-menu-prevent-overflow');
+				});
+				var selector = '.oxy-nav-menu-open .menu-item a[href*="#"]';
+				jQuery('body').on('click', selector, function(){
+					jQuery('.oxy-nav-menu-open').removeClass('oxy-nav-menu-open');
+					jQuery('body').removeClass('oxy-nav-menu-prevent-overflow');
+					jQuery('html').removeClass('oxy-nav-menu-prevent-overflow');
+					jQuery(this).click();
+				});
+			});
+		</script>
+
+	<script type="text/javascript" id="page-scroll-to-id-plugin-script-js-extra">
+/* <![CDATA[ */
+var mPS2id_params = {"instances":{"mPS2id_instance_0":{"selector":"a[href*='#']:not([href='#'])","autoSelectorMenuLinks":"false","excludeSelector":"a[href^='#tab-'], a[href^='#tabs-'], a[data-toggle]:not([data-toggle='tooltip']), a[data-slide], a[data-vc-tabs], a[data-vc-accordion], a.screen-reader-text.skip-link, a.oxy-table-of-contents_link, .slide-list-holder .tab-list a, .header-mm__trigger a, .mPS2id-ignore, .mPS2id-ignore a","scrollSpeed":800,"autoScrollSpeed":"true","scrollEasing":"easeInOutQuint","scrollingEasing":"easeOutQuint","forceScrollEasing":"false","pageEndSmoothScroll":"true","stopScrollOnUserAction":"false","autoCorrectScroll":"false","autoCorrectScrollExtend":"false","layout":"vertical","offset":"header.oxy-header-wrapper","dummyOffset":"false","highlightSelector":"","clickedClass":"mPS2id-clicked","targetClass":"mPS2id-target","highlightClass":"mPS2id-highlight","forceSingleHighlight":"false","keepHighlightUntilNext":"false","highlightByNextTarget":"false","appendHash":"false","scrollToHash":"true","scrollToHashForAll":"true","scrollToHashDelay":0,"scrollToHashUseElementData":"true","scrollToHashRemoveUrlHash":"false","disablePluginBelow":0,"adminDisplayWidgetsId":"true","adminTinyMCEbuttons":"true","unbindUnrelatedClickEvents":"false","unbindUnrelatedClickEventsSelector":"","normalizeAnchorPointTargets":"false","encodeLinks":"false"}},"total_instances":"1","shortcode_class":"_ps2id"};
+//# sourceURL=page-scroll-to-id-plugin-script-js-extra
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://aira.net/wp-content/plugins/page-scroll-to-id/js/page-scroll-to-id.min.js?ver=1.7.9" id="page-scroll-to-id-plugin-script-js"></script>
+<script data-minify="1" type="text/javascript" src="https://aira.net/wp-content/cache/min/1/wp-content/plugins/oxygen/component-framework/vendor/aos/aos.js?ver=1773047036" id="oxygen-aos-js"></script>
+<script type="rocketlazyloadscript" data-minify="1" data-rocket-type="text/javascript" data-rocket-src="https://aira.net/wp-content/cache/min/1/wp-content/plugins/oxyextras/components/assets/inert.js?ver=1773047036" id="extras-inert-js"></script>
+<script data-minify="1" type="text/javascript" src="https://aira.net/wp-content/cache/min/1/wp-content/plugins/oxyextras/components/assets/offcanvas-init.js?ver=1773047036" id="extras-offcanvas-js"></script>
+<script type="text/javascript" id="ct-footer-js">
+	  	AOS.init({
+	  		  		  		  		  		  		  				  			})
+		
+				jQuery('body').addClass('oxygen-aos-enabled');
+		
+		
+	</script><link data-minify="1" href="https://aira.net/wp-content/cache/min/1/wp-content/plugins/facetwp/assets/css/front.css?ver=1773047037" rel="stylesheet">
+<script src="https://aira.net/wp-content/plugins/facetwp/assets/js/dist/front.min.js?ver=4.4.1"></script>
+<script>
+window.FWP_JSON = {"prefix":"_","no_results_text":"No results found","ajaxurl":"https:\/\/aira.net\/wp-json\/facetwp\/v1\/refresh","nonce":"520c1444f6","preload_data":{"facets":{"categories_dropdown":"<select class=\"facetwp-dropdown\"><option value=\"\">Any<\/option><option value=\"digital-pr\">Digital PR<\/option><option value=\"inbound\">Inbound<\/option><option value=\"seo\">SEO<\/option><option value=\"paid-media\">Paid Media<\/option><option value=\"content-strategy\">Content Strategy<\/option><option value=\"culture\">Culture<\/option><option value=\"events\">Events<\/option><option value=\"general\">General<\/option><option value=\"digital-marketing\">Digital Marketing<\/option><option value=\"the-future\">The Future<\/option><\/select>","pagination":"<div class=\"facetwp-pager\"><a class=\"facetwp-page first active\" data-page=\"1\">1<\/a><a class=\"facetwp-page\" data-page=\"2\">2<\/a><a class=\"facetwp-page\" data-page=\"3\">3<\/a><a class=\"facetwp-page\" data-page=\"4\">4<\/a><a class=\"facetwp-page\" data-page=\"5\">5<\/a><a class=\"facetwp-page dots\">\u2026<\/a><a class=\"facetwp-page last\" data-page=\"11\">11<\/a><a class=\"facetwp-page next\" data-page=\"2\">Next \u00bb<\/a><\/div>","categories":"<div class=\"facetwp-checkbox\" data-value=\"digital-pr\"><span class=\"facetwp-display-value\">Digital PR<\/span><span class=\"facetwp-counter\">(32)<\/span><\/div><div class=\"facetwp-checkbox\" data-value=\"inbound\"><span class=\"facetwp-display-value\">Inbound<\/span><span class=\"facetwp-counter\">(30)<\/span><\/div><div class=\"facetwp-checkbox\" data-value=\"seo\"><span class=\"facetwp-display-value\">SEO<\/span><span class=\"facetwp-counter\">(24)<\/span><\/div><div class=\"facetwp-checkbox\" data-value=\"paid-media\"><span class=\"facetwp-display-value\">Paid Media<\/span><span class=\"facetwp-counter\">(19)<\/span><\/div><div class=\"facetwp-checkbox\" data-value=\"content-strategy\"><span class=\"facetwp-display-value\">Content Strategy<\/span><span class=\"facetwp-counter\">(18)<\/span><\/div><div class=\"facetwp-checkbox\" data-value=\"culture\"><span class=\"facetwp-display-value\">Culture<\/span><span class=\"facetwp-counter\">(12)<\/span><\/div><div class=\"facetwp-checkbox\" data-value=\"events\"><span class=\"facetwp-display-value\">Events<\/span><span class=\"facetwp-counter\">(12)<\/span><\/div><div class=\"facetwp-checkbox\" data-value=\"general\"><span class=\"facetwp-display-value\">General<\/span><span class=\"facetwp-counter\">(9)<\/span><\/div><div class=\"facetwp-checkbox\" data-value=\"digital-marketing\"><span class=\"facetwp-display-value\">Digital Marketing<\/span><span class=\"facetwp-counter\">(8)<\/span><\/div><div class=\"facetwp-checkbox\" data-value=\"the-future\"><span class=\"facetwp-display-value\">The Future<\/span><span class=\"facetwp-counter\">(7)<\/span><\/div><div class=\"facetwp-checkbox\" data-value=\"hubspot\"><span class=\"facetwp-display-value\">HubSpot<\/span><span class=\"facetwp-counter\">(6)<\/span><\/div><div class=\"facetwp-checkbox\" data-value=\"analytics\"><span class=\"facetwp-display-value\">Analytics<\/span><span class=\"facetwp-counter\">(5)<\/span><\/div><div class=\"facetwp-checkbox\" data-value=\"ecommerce\"><span class=\"facetwp-display-value\">eCommerce<\/span><span class=\"facetwp-counter\">(5)<\/span><\/div><div class=\"facetwp-checkbox\" data-value=\"social-media\"><span class=\"facetwp-display-value\">Social Media<\/span><span class=\"facetwp-counter\">(5)<\/span><\/div><div class=\"facetwp-checkbox\" data-value=\"google-ads\"><span class=\"facetwp-display-value\">Google Ads<\/span><span class=\"facetwp-counter\">(3)<\/span><\/div><div class=\"facetwp-checkbox\" data-value=\"account-based-marketing\"><span class=\"facetwp-display-value\">Account-based Marketing<\/span><span class=\"facetwp-counter\">(2)<\/span><\/div><div class=\"facetwp-checkbox\" data-value=\"design\"><span class=\"facetwp-display-value\">Design<\/span><span class=\"facetwp-counter\">(2)<\/span><\/div><div class=\"facetwp-checkbox\" data-value=\"email\"><span class=\"facetwp-display-value\">Email<\/span><span class=\"facetwp-counter\">(2)<\/span><\/div><div class=\"facetwp-checkbox\" data-value=\"facebook\"><span class=\"facetwp-display-value\">Facebook<\/span><span class=\"facetwp-counter\">(2)<\/span><\/div><div class=\"facetwp-checkbox\" data-value=\"giving-back\"><span class=\"facetwp-display-value\">Giving Back<\/span><span class=\"facetwp-counter\">(2)<\/span><\/div><div class=\"facetwp-checkbox\" data-value=\"productivity\"><span class=\"facetwp-display-value\">Productivity<\/span><span class=\"facetwp-counter\">(2)<\/span><\/div><div class=\"facetwp-checkbox\" data-value=\"webinars\"><span class=\"facetwp-display-value\">Webinars<\/span><span class=\"facetwp-counter\">(2)<\/span><\/div><div class=\"facetwp-checkbox\" data-value=\"cro\"><span class=\"facetwp-display-value\">CRO<\/span><span class=\"facetwp-counter\">(1)<\/span><\/div><div class=\"facetwp-checkbox\" data-value=\"search-love\"><span class=\"facetwp-display-value\">Search Love<\/span><span class=\"facetwp-counter\">(1)<\/span><\/div><div class=\"facetwp-checkbox\" data-value=\"technical-seo\"><span class=\"facetwp-display-value\">Technical SEO<\/span><span class=\"facetwp-counter\">(1)<\/span><\/div><div class=\"facetwp-checkbox\" data-value=\"uncategorized\"><span class=\"facetwp-display-value\">Uncategorized<\/span><span class=\"facetwp-counter\">(1)<\/span><\/div><div class=\"facetwp-checkbox\" data-value=\"ux\"><span class=\"facetwp-display-value\">UX<\/span><span class=\"facetwp-counter\">(1)<\/span><\/div>"},"template":"","settings":{"debug":{"query_args":{"post_type":["post"],"order":"","orderby":"","ignore_sticky_posts":true,"posts_per_page":"16","error":"","m":"","p":0,"post_parent":"","subpost":"","subpost_id":"","attachment":"","attachment_id":0,"name":"","pagename":"","page_id":0,"second":"","minute":"","hour":"","day":0,"monthnum":0,"year":0,"w":0,"category_name":"","tag":"","cat":"","tag_id":"","author":"","author_name":"","feed":"","tb":"","paged":1,"meta_key":"","meta_value":"","preview":"","s":null,"sentence":"","title":"","fields":"","menu_order":"","embed":"","category__in":[],"category__not_in":[],"category__and":[],"post__in":[],"post__not_in":[6785,1566,1650],"post_name__in":[],"tag__in":[],"tag__not_in":[],"tag__and":[],"tag_slug__in":[],"tag_slug__and":[],"post_parent__in":[],"post_parent__not_in":[],"author__in":[],"author__not_in":[],"search_columns":[],"facetwp":true},"sql":"SELECT SQL_CALC_FOUND_ROWS  wp_posts.ID\n\t\t\t\t\t FROM wp_posts \n\t\t\t\t\t WHERE 1=1  AND wp_posts.ID NOT IN (1566,1650,6785) AND ((wp_posts.post_type = 'post' AND (wp_posts.post_status = 'publish' OR wp_posts.post_status = 'acf-disabled')))\n\t\t\t\t\t \n\t\t\t\t\t ORDER BY wp_posts.post_date DESC\n\t\t\t\t\t LIMIT 0, 16","facets":{"categories_dropdown":{"name":"categories_dropdown","label":"Categories Dropdown","type":"dropdown","source":"tax\/category","parent_term":"","modifier_type":"off","modifier_values":"","hierarchical":"no","orderby":"count","count":"10","source_other":"","label_any":"Any","operator":"or","selected_values":[]},"pagination":{"name":"pagination","label":"pagination","type":"pager","source":"","source_other":"","pager_type":"numbers","inner_size":"4","dots_label":"\u2026","prev_label":"\u00ab Prev","next_label":"Next \u00bb","count_text_plural":"[lower] - [upper] of [total] results","count_text_singular":"1 result","count_text_none":"No results","load_more_text":"Load more","loading_text":"Loading...","default_label":"Per page","per_page_options":"10, 25, 50, 100","operator":"or","selected_values":[]},"categories":{"name":"categories","label":"Categories","type":"checkboxes","source":"tax\/category","parent_term":"","hierarchical":"no","show_expanded":"no","ghosts":"no","preserve_ghosts":"no","operator":"and","orderby":"count","count":"30","soft_limit":"","modifier_type":"off","modifier_values":"","selected_values":[]}},"template":{"name":"wp"},"settings":{"thousands_separator":",","decimal_separator":".","prefix":"_","load_jquery":"no","debug_mode":"on","enable_indexer":"yes","gmaps_api_key":"","places_version":"place-class"},"last_indexed":"3 years","row_counts":{"campaign_agency":132,"campaign_date":140,"campaign_format":174,"campaign_industry":229,"case_study_industry":229,"categories":541,"categories_dropdown":541,"cs_business_model":23,"discipline":400,"member_position":15},"hooks_used":{"pre_get_posts":["wp-content\/plugins\/happyfiles-pro\/includes\/query.php:15","wp-content\/plugins\/oxygen\/component-framework\/admin\/cpt-templates.php:1698","wp-content\/plugins\/post-types-order\/include\/class.cpto.php:100"],"facetwp_facet_dropdown_show_counts":["wp-includes\/functions.php:6974"],"facetwp_is_main_query":["wp-content\/plugins\/code-snippets\/php\/snippet-ops.php(663) : eval()'d code:1"],"facetwp_facet_orderby":["wp-content\/plugins\/code-snippets\/php\/snippet-ops.php(663) : eval()'d code:6","wp-content\/plugins\/code-snippets\/php\/snippet-ops.php(663) : eval()'d code:21"]},"post_types":["book","campaigns","careers","case_studies","content_offerings","culture_code","custom_graphs","experts","future_of_ai_content","page","post","rm_content_editor","state_link_building","state_technical_seo","team","testimonials","webinars","who_we_help"]},"pager":{"page":1,"per_page":16,"total_rows":171,"total_rows_unfiltered":171,"total_pages":11},"num_choices":{"categories_dropdown":10,"categories":27},"labels":{"categories_dropdown":"Categories Dropdown","pagination":"pagination","categories":"Categories"},"pagination":{"pager_type":"numbers","scroll_target":"","scroll_offset":0},"categories":{"show_expanded":"no"},"places":"place-class"},"sort":"<select class=\"facetwp-sort-select\"><option value=\"default\">Sort by<\/option><option value=\"title_asc\">Title (A-Z)<\/option><option value=\"title_desc\">Title (Z-A)<\/option><option value=\"date_desc\">Date (Newest)<\/option><option value=\"date_asc\">Date (Oldest)<\/option><\/select>"},"expand":"[+]","collapse":"[-]"};
+window.FWP_HTTP = {"get":[],"uri":"blog","url_vars":[]};
+</script>
+<script>window.lazyLoadOptions=[{elements_selector:"img[data-lazy-src],.rocket-lazyload",data_src:"lazy-src",data_srcset:"lazy-srcset",data_sizes:"lazy-sizes",class_loading:"lazyloading",class_loaded:"lazyloaded",threshold:450,callback_loaded:function(element){if(element.tagName==="IFRAME"&&element.dataset.rocketLazyload=="fitvidscompatible"){if(element.classList.contains("lazyloaded")){if(typeof window.jQuery!="undefined"){if(jQuery.fn.fitVids){jQuery(element).parent().fitVids()}}}}}},{elements_selector:".rocket-lazyload",data_src:"lazy-src",data_srcset:"lazy-srcset",data_sizes:"lazy-sizes",class_loading:"lazyloading",class_loaded:"lazyloaded",threshold:450,}];window.addEventListener('LazyLoad::Initialized',function(e){var lazyLoadInstance=e.detail.instance;if(window.MutationObserver){var observer=new MutationObserver(function(mutations){var image_count=0;var iframe_count=0;var rocketlazy_count=0;mutations.forEach(function(mutation){for(var i=0;i<mutation.addedNodes.length;i++){if(typeof mutation.addedNodes[i].getElementsByTagName!=='function'){continue}
+if(typeof mutation.addedNodes[i].getElementsByClassName!=='function'){continue}
+images=mutation.addedNodes[i].getElementsByTagName('img');is_image=mutation.addedNodes[i].tagName=="IMG";iframes=mutation.addedNodes[i].getElementsByTagName('iframe');is_iframe=mutation.addedNodes[i].tagName=="IFRAME";rocket_lazy=mutation.addedNodes[i].getElementsByClassName('rocket-lazyload');image_count+=images.length;iframe_count+=iframes.length;rocketlazy_count+=rocket_lazy.length;if(is_image){image_count+=1}
+if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_count>0){lazyLoadInstance.update()}});var b=document.getElementsByTagName("body")[0];var config={childList:!0,subtree:!0};observer.observe(b,config)}},!1)</script><script data-no-minify="1" async src="https://aira.net/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js"></script><!-- /WP_FOOTER --> 
+</body>
+</html>
+
+<!-- This website is like a Rocket, isn't it? Performance optimized by WP Rocket. Learn more: https://wp-rocket.me -->
